@@ -47,7 +47,7 @@ class AprsTnc(val protocol: Protocol, channel: Int = 0) {
                 val char = (byte.toInt() and 255).toChar()
                 if (char == '\r' || char == '\n') {
                     if (line.isNotEmpty() && !overflow) {
-                        RadioPacket.parse(line.toString(), receiveOnly = true)?.let(::add)
+                        RadioPacket.parse(RadioPacket.decodeMonitorText(line.toString()), receiveOnly = true)?.let(::add)
                     }
                     line.clear()
                     overflow = false

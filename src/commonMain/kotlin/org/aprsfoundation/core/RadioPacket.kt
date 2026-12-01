@@ -16,16 +16,26 @@ data class RadioPacket(val source: String, val destination: String, val path: Li
     val key get() = "$source>$destination:$payload" // Deliberately ignore the changing digipeater path.
     val usedHops get() = path.indexOfLast {it.endsWith('*')}+1
     companion object {
+        /** Interpret message bytes as UTF-8, retaining the octets of binary APRS formats. */
+        fun decodeMonitorText(octets: String): String {
+            if (octets.none { it.code >= 128 }) return octets
+            val payload = if (octets.startsWith(':') || octets.startsWith('}')) octets else octets.substringAfter(':', "")
+            if (!payload.startsWith(':') && !payload.startsWith('}')) return octets
+            val decoded = ByteArray(octets.length) { octets[it].code.toByte() }.decodeToString()
+            return if (decoded.all { it.code < 128 || AprsMessages.greek(it) }) decoded else octets
+        }
+
         fun address(call: String): Boolean = Regex("[A-Z0-9]{1,6}(-(?:[0-9]|1[0-5]))?").matches(call)
         fun parse(line: String, receiveOnly:Boolean=false): RadioPacket? = runCatching {
-            require(line.length in 5..510 && line.none {it=='\r' || it=='\n' || (!receiveOnly && it.code>127) || it.code==0})
+            require(line.length in 5..510 && line.none {it=='\r' || it=='\n' || (!receiveOnly && it.code>127 && !AprsMessages.greek(it)) || it.code==0})
+            if (!receiveOnly && line.any { it.code > 127 }) require(line.encodeToByteArray().size <= 510)
             val colon=line.indexOf(':'); val arrow=line.indexOf('>')
             require(arrow>0 && colon>arrow)
             val parts=line.substring(arrow+1,colon).split(',').mapIndexed {index,value->if(receiveOnly && index==0)value.uppercase() else value}
             val source=line.substring(0,arrow).let {if(receiveOnly)it.uppercase() else it}
             fun internetAddress(value:String)=value.length in 1..9 && Regex("[A-Z0-9]+(-[A-Z0-9]{1,2})?").matches(value)
             require(internetAddress(source) && internetAddress(parts.first()))
-            require(parts.size<=18 && parts.drop(1).all {it.isNotEmpty() && it.length<=10 && it.all {c->c.isLetterOrDigit() || c in "-*"}})
+            require(parts.size<=18 && parts.drop(1).all {it.isNotEmpty() && it.length<=10 && it.all {c->(receiveOnly || c.code < 128) && (c.isLetterOrDigit() || c in "-*")}})
             RadioPacket(source,parts.first(),parts.drop(1),line.substring(colon+1)).also {require(it.payload.isNotEmpty())}
         }.getOrNull()
     }
@@ -34,7 +44,9 @@ data class RadioPacket(val source: String, val destination: String, val path: Li
 /** AX.25 UI frames without HDLC flags or FCS. Non-UI/non-APRS frames are rejected. */
 object Ax25Ui {
     fun encode(packet: RadioPacket): ByteArray {
-        require(packet.path.size<=8 && packet.payload.length<=256)
+        require(packet.payload.length <= 256)
+        val info = packet.payload.encodeToByteArray()
+        require(packet.path.size<=8 && info.size<=256)
         val addresses=listOf(packet.destination,packet.source)+packet.path
         val bytes=mutableListOf<Byte>()
         addresses.forEachIndexed {index, raw ->
@@ -45,7 +57,9 @@ object Ax25Ui {
             bytes.add((0x60 or (ssid shl 1) or (if(index==addresses.lastIndex) 1 else 0) or
                 (if(index==0 || repeated) 0x80 else 0)).toByte())
         }
-        bytes.add(3);bytes.add(0xf0.toByte());packet.payload.forEach {require(it.code in 1..127 && it !in "\r\n");bytes.add(it.code.toByte())}
+        bytes.add(3);bytes.add(0xf0.toByte())
+        require(packet.payload.all { (it.code in 1..127 || AprsMessages.greek(it)) && it !in "\r\n" })
+        bytes.addAll(info.toList())
         return bytes.toByteArray()
     }
     fun decode(bytes: ByteArray): RadioPacket? = runCatching {
@@ -62,7 +76,7 @@ object Ax25Ui {
         require(addresses.size>=2 && offset+2<bytes.size && bytes[offset].toInt()==3 && bytes[offset+1].toInt() and 255==240)
         val payload=bytes.drop(offset+2).map {(it.toInt() and 255).toChar()}.joinToString("")
         require(payload.length<=256)
-        RadioPacket.parse(RadioPacket(addresses[1],addresses[0],addresses.drop(2),payload).line(), receiveOnly = true) ?: error("Invalid payload")
+        RadioPacket.parse(RadioPacket(addresses[1],addresses[0],addresses.drop(2),RadioPacket.decodeMonitorText(payload)).line(), receiveOnly = true) ?: error("Invalid payload")
     }.getOrNull()
 }
 

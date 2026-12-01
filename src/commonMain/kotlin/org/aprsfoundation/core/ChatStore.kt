@@ -66,21 +66,21 @@ open class ChatStore(
     private fun has(sqlText: String, vararg values: Any?): Boolean =
         sql.query(sqlText, values.toList()) { true }.isNotEmpty()
     private fun nextGroup()=sql.query("SELECT COALESCE(MAX(id),0)+1 FROM messages",emptyList()){it.number(0)}.single()
-    private val wirePart=Regex("J[0-9A-Z]{3}[1-5]")
-    private val numberedPart=Regex("^\\(([1-5])/([2-5])\\) ")
+    private val wirePart=Regex("J[0-9A-Z]{3}[1-9A-Z]")
+    private val numberedPart=Regex("^\\(([1-9][0-9]?)/([1-9][0-9]?)\\) ")
     private fun incomingGroup(account:String,m:AprsMessage,time:Long):Long {
         val wire=m.id?.takeIf(wirePart::matches) ?: return 0
         val match=numberedPart.find(m.text) ?: return 0
-        val index=match.groupValues[1].single()
-        val total=match.groupValues[2].single()
-        if(index!=wire.last() || index>total)return 0
+        val index = match.groupValues[1].toInt()
+        val total = match.groupValues[2].toInt()
+        if (total !in 2..35 || index > total || index != wire.last().digitToInt(36)) return 0
         val args=listOf(account,m.sender,wire.take(4)+"%",time-86_400_000)
         val existing=sql.query("SELECT multipart_id,wire_id,body FROM messages WHERE account=? AND peer=? AND outgoing=0 AND wire_id LIKE ? AND time>=?",args){
             Triple(it.number(0),it.text(1),it.text(2))
         }
         if(existing.isEmpty())return nextGroup()
         val group=existing.first().first
-        if(group!=0L && existing.all {(id,old,body)->id==group && old!=wire && body.startsWith("("+old.last()+"/"+total+") ")})return group
+        if(group!=0L && existing.all {(id,old,body)->id==group && old!=wire && body.startsWith("("+old.last().digitToIntOrNull(36)+"/"+total+") ")})return group
         // Conflicting segments invalidate the earlier association too; preserve all raw messages.
         if(group!=0L)sql.execute("UPDATE messages SET multipart_id=0 WHERE multipart_id=?",group)
         return 0L
@@ -112,12 +112,12 @@ open class ChatStore(
             val numbered=parts.size>1 && parts.withIndex().all {(i,part)->part.startsWith("("+(i+1)+"/"+parts.size+") ")}
             val group=if(numbered)nextGroup() else 0L
             var prefix=""
-            if(numbered && parts.size<=5) do {
+            if(numbered && parts.size<=35) do {
                 prefix="J"+Random.nextInt(46656).toString(36).uppercase().padStart(3,'0')
             }while(has("SELECT 1 FROM messages WHERE account=? AND peer=? AND outgoing=1 AND wire_id LIKE ? AND time>=? LIMIT 1",account,peer,prefix+"%",time-86_400_000))
             for ((index,part) in parts.withIndex()) {
                 var wire: String
-                if(prefix.isNotEmpty())wire=prefix+(index+1) else do {
+                if(prefix.isNotEmpty())wire=prefix+(index+1).toString(36).uppercase() else do {
                     wire = Random.nextInt(0x100000).toString(16).padStart(5, '0').uppercase()
                 } while (has("SELECT 1 FROM messages WHERE account=? AND peer=? AND outgoing=1 AND wire_id=? AND time>? LIMIT 1",
                         account, peer, wire, time - 86_400_000))

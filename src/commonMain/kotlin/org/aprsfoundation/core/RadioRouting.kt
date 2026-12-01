@@ -46,7 +46,7 @@ class RadioRouter(private val ownCall: String, private val rules: RadioRules) {
         var packet=original
         repeat(3) {
             if(blocked(packet,true) || packet.payload.startsWith('?')) return null
-            if(!packet.payload.startsWith('}')) return packet.copy(path=packet.path+listOf(if(canReply) "qAR" else "qAO",ownCall)).line().takeIf {it.length<=510}
+            if(!packet.payload.startsWith('}')) return packet.copy(path=packet.path+listOf(if(canReply) "qAR" else "qAO",ownCall)).line().takeIf {it.encodeToByteArray().size<=510}
             packet=RadioPacket.parse(packet.payload.drop(1)) ?: return null
         }
         return null
@@ -79,7 +79,7 @@ class RadioRouter(private val ownCall: String, private val rules: RadioRules) {
         val messageAllowed=message!=null && local(port,message.recipient,now) && !recentInternet(message.recipient,now)
         if(!explicitlyAllowed && !messageAllowed && !associatedPosition) return null
         val inner=packet.copy(path=listOf("TCPIP","$ownCall*"))
-        return RadioPacket(ownCall,"APRS",path,"}"+inner.line()).takeIf {it.payload.length<=256}
+        return RadioPacket(ownCall,"APRS",path,"}"+inner.line()).takeIf {it.payload.encodeToByteArray().size<=256}
     }
     fun gatedToRadio(port: String, packet: RadioPacket, now: Long) {
         if(AprsMessages.parse(packet.line())!=null) associated[port to packet.source]=now

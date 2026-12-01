@@ -15,7 +15,41 @@ class AprsMessagesTest {
         assertEquals("AB", reply.id); assertEquals("CD", reply.replyAck)
         assertEquals("CD", AprsMessages.parse("N1CALL>APRS::N0CALL   :ackAB}CD")?.replyAck)
     }
-    @Test fun rejectsInjectionUnicodeAndOverlongMessages() {
+    @Test fun greekTextUsesUtf8WireBudgetsAndKeepsReplyAck() {
+        val exact = "α".repeat(33) + "!"
+        assertTrue(AprsMessages.validText(exact))
+        assertFalse(AprsMessages.validText(exact + "!"))
+        val packet = AprsMessages.packet("SV1UY","N0CALL",exact,"A1").trimEnd()
+        assertEquals(exact, AprsMessages.parse(packet + "}42")?.text)
+        assertEquals("42", AprsMessages.parse(packet + "}42")?.replyAck)
+        for (body in listOf("Χαίρετε ".repeat(35), "ἄ".repeat(300), "Καλημε\u0301ρα ".repeat(30))) {
+            val parts = AprsMessages.split(body)
+            assertTrue(parts.all { it.encodeToByteArray().size <= 67 && AprsMessages.validText(it) })
+            assertEquals(body, parts.joinToString("") { it.substringAfter(") ") })
+        }
+    }
+
+    @Test fun greekRadioMessagesSurviveFragmentedUtf8OnEveryTnc() {
+        val text = "Καλημέρα από Αθήνα"
+        val packet = AprsTnc.message("SV1UY","N0CALL",text,"31",listOf("WIDE1-1"))
+        for (protocol in AprsTnc.Protocol.values()) {
+            val tnc = AprsTnc(protocol)
+            val encoded = tnc.encode(packet)
+            val decoded = encoded.flatMap { byte -> tnc.receive(byteArrayOf(byte)) }
+            assertEquals(listOf(packet), decoded)
+            assertEquals(text, AprsMessages.parse(decoded.single().line())?.text)
+        }
+        // Literal UTF-8 wire bytes for the Greek capital delta, independent of our encoder.
+        val delta = "SV1UY>APRS::N0CALL   :".encodeToByteArray() +
+            byteArrayOf(0xce.toByte(), 0x94.toByte()) + "{31\r\n".encodeToByteArray()
+        val message = AprsTnc(AprsTnc.Protocol.TNC2).receive(delta).single()
+        assertEquals("Δ", AprsMessages.parse(message.line())?.text)
+        assertContentEquals(delta, AprsTnc(AprsTnc.Protocol.TNC2).encode(message))
+        val legacy = "!" + 0xff.toChar() + 0xc0.toChar()
+        assertEquals(legacy, RadioPacket.decodeMonitorText(legacy))
+    }
+
+    @Test fun rejectsInjectionUnsupportedTextAndOverlongMessages() {
         for(text in listOf("", " ", "hello\r\nuser", "café", "a".repeat(68), "bad|", "bad~", "bad{")) {
             assertFailsWith<IllegalArgumentException> { AprsMessages.packet("N0CALL", "N1CALL", text, "1") }
         }

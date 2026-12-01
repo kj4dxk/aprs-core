@@ -86,16 +86,16 @@ class AprsIsClient(
 
     /** Send a formatted report on the current verified connection, never a saved offline beacon. */
     suspend fun sendBroadcast(account: String, packet: String) {
-        require(packet.endsWith("\r\n") && packet.length <= 512)
+        require(packet.endsWith("\r\n") && packet.encodeToByteArray().size <= 512)
         val line=packet.dropLast(2)
         require(AprsProtocol.validCallsign(line.substringBefore('>')))
-        require(line.none {it=='\r' || it=='\n' || it.code !in 1..127})
+        require(line.none {it=='\r' || it=='\n' || it.code==0})
         val envelope=line.substringAfter('>').substringBefore(':')
         require(envelope.endsWith(",TCPIP*"))
         val destination=envelope.removeSuffix(",TCPIP*")
         val payload=line.substringAfter(':')
-        if(payload.firstOrNull() in listOf('`','\'')) require(MicE.decode(line.substringBefore('>'),destination,payload,0)!=null)
-        else require(destination=="APRS" && line.all {it.code in 32..126})
+        if(payload.firstOrNull() in listOf('`','\'')) require(line.all { it.code in 1..127 } && MicE.decode(line.substringBefore('>'),destination,payload,0)!=null)
+        else require(destination=="APRS" && (line.all {it.code in 32..126} || AprsMessages.parse(line) != null))
         val active=checkNotNull(sender.value) { "Not connected" }
         check(active.callsign == account)
         active.write(packet)
