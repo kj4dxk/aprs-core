@@ -3,7 +3,8 @@ package org.aprsfoundation.core
 /** APRS 1.0 messages, explicit ACK/REJ, and APRS 1.1 reply-ack suffixes. */
 data class AprsMessage(val sender: String, val recipient: String, val text: String,
                        val id: String? = null, val acknowledgement: String? = null,
-                       val rejected: Boolean = false, val replyAck: String? = null)
+                       val rejected: Boolean = false, val replyAck: String? = null,
+                       val acknowledgementId: String? = id)
 
 object AprsMessages {
     // APRSIS32 uses UTF-8 for Greek message bodies. Protocol identifiers remain ASCII.
@@ -52,7 +53,7 @@ object AprsMessages {
     }
 
     fun ack(sender: String, recipient: String, id: String): String {
-        require(idPattern.matches(id))
+        require(Regex("[A-Za-z0-9]{1,5}(?:\\}[A-Za-z0-9]{0,5})?").matches(id))
         return envelope(sender, recipient, "ack$id")
     }
     fun unnumbered(sender:String,recipient:String,text:String):String {
@@ -89,7 +90,10 @@ object AprsMessages {
             reply = ids.getOrNull(1)?.ifEmpty { null }
             require(reply == null || idPattern.matches(reply))
         }
-        AprsMessage(sender, recipient, text, id, replyAck = reply)
+        // Echo the complete received message number in an explicit ACK.
+        // Keeping only MM from MM}AA makes APRSIS32 flag a non-reply ACK.
+        AprsMessage(sender, recipient, text, id, replyAck = reply,
+            acknowledgementId = if(suffix>=0) payload.substring(suffix+1) else null)
     }.getOrNull()
 }
 

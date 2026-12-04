@@ -44,7 +44,7 @@ class ChatSession(
                 try {
                     repository.receive(account, message)
                     if (message.id != null && client.canSend())
-                        client.acknowledge(account, message.sender, message.id)
+                        client.acknowledge(account, message.sender, message.acknowledgementId ?: message.id)
                 } catch (cancelled: CancellationException) { throw cancelled }
                 catch (_: Exception) { error("Unable to save or acknowledge an incoming message") }
             }

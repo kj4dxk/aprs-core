@@ -3,6 +3,17 @@ package org.aprsfoundation.core
 import kotlin.test.*
 
 class AprsMessagesTest {
+    @Test fun explicitAckEchoesReplyAckSuffixWithoutChangingStoredMessageId() {
+        for(number in listOf("RU}","RU}AB","RU")) {
+            val received=AprsMessages.parse("SV1GY>APRS::SV1UY    :Καλησπέρα{$number")!!
+            assertEquals("RU",received.id)
+            assertEquals(number,received.acknowledgementId)
+            val ack=AprsMessages.ack("SV1UY",received.sender,received.acknowledgementId!!)
+            assertTrue(ack.endsWith(":ack$number\r\n"))
+            assertEquals("RU",AprsMessages.parse(ack.trimEnd())!!.acknowledgement)
+        }
+        assertFailsWith<IllegalArgumentException>{AprsMessages.ack("SV1UY","SV1GY","RU}\r\n")}
+    }
     @Test fun roundTripsAndPadsRecipient() {
         val packet = AprsMessages.packet("N0CALL-12", "N1CALL-7", "Hello", "A12")
         assertEquals("N0CALL-12>APRS,TCPIP*::N1CALL-7 :Hello{A12\r\n", packet)
