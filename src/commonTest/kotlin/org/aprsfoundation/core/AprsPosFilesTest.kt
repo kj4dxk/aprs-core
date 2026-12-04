@@ -15,4 +15,10 @@ class AprsPosFilesTest {
         assertFailsWith<IllegalArgumentException>{AprsPosFiles.parse("BAD!not a position")}
         assertFailsWith<IllegalArgumentException>{AprsPosFiles.parse("ABC!3329.10N408548.53WU\nDEF!3329.10N408548.53WU",1)}
     }
+    @Test fun reportingImportRetainsValidRowsWithoutGuessingMissingDigits() {
+        val report=AprsPosFiles.parseReport("KIH58!3329.10N408548.53WU Valid\nKIH51!3321.23N408909.WU Missing longitude digits\nWNG642!3420.66N608626.33WU Valid\n")
+        assertEquals(listOf("KIH58","WNG642"),report.points.map {it.callsign})
+        assertEquals(1,report.invalidEntries)
+        assertTrue(report.problems.single().contains("line 2"))
+    }
 }
