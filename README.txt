@@ -4,6 +4,7 @@ and email packet splitting. Compiled with APRSERJ64 0.7.0; tests were deliberate
 not run for this update. Previous test results below apply to earlier revisions.
 
 Shared APRS core for APRSERJa, APRSERJ64 and APRSERJi
+Apple client (JP Watters, KC9KKO): https://github.com/jpwatters/APRSERJi
 
 Canonical source: https://github.com/kj4dxk/aprs-core
 The APRS engine is based on APRSIS32 and APRSISMO. Project code is licensed under
