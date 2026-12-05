@@ -76,6 +76,7 @@ object AprsProtocol {
         require(callsign.length <= 9)
         var body = line.substring(separator + 1)
         require(body.isNotEmpty())
+        if(body.startsWith('$')) return AprsNmeaPosition.decode(callsign,body,nowMillis)
         if(body[0] in "`'\u001c\u001d") return MicE.decode(callsign,line.substring(headerEnd+1,separator).substringBefore(','),body,nowMillis)
         if(body.startsWith(':')) {
             val message=AprsMessages.parse(line) ?: return null
