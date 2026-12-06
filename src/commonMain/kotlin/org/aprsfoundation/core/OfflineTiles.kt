@@ -77,7 +77,7 @@ fun framedTiles(lat:Double,lon:Double,zoom:Double,width:Double,height:Double,low
 
 /** Walk clockwise square rings in XYZ coordinates, clipping each edge to the download area. */
 fun spiralTiles(bands:List<TileBand>,latitude:Double,longitude:Double):Sequence<Tile> = sequence {
-    for((zoom,level) in bands.groupBy {it.z}.toSortedMap()){
+    for((zoom,level) in bands.groupBy { it.z }.entries.sortedBy { it.key }){
         val n=1 shl zoom
         val lat=latitude.coerceIn(-85.05113,85.05113)
         val center=TilePlan.bands(lat,longitude,lat,longitude,zoom,zoom).single()
