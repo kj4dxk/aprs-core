@@ -37,7 +37,7 @@ object MicE {
         val custom=dest.take(3).any {it in 'A'..'K'}
         val status=if(custom && dest.take(3).any {it in 'P'..'Z'}) "Unknown" else if(custom) "Custom ${7-bits}" else statuses[7-bits]
         val text=body.drop(9)
-        val altitude=Regex("([!-{]{3})}").find(text.replace(Regex("\\|[!-{]{4,14}\\|"),""))?.groupValues?.get(1)?.fold(0) {v,c->v*91+c.code-33}?.minus(10000)?.toDouble()
+        val altitude=Regex("([!-{]{3})\\}").find(text.replace(Regex("\\|[!-{]{4,14}\\|"),""))?.groupValues?.get(1)?.fold(0) {v,c->v*91+c.code-33}?.minus(10000)?.toDouble()
         val refined=PositionDao.refine(lat,lon,text,ambiguity,dest[3]>='P',dest[5]>='P')
         lat=refined.first;lon=refined.second
         AprsStation(call,lat,lon,body[8],body[7],text,now,course.toDouble().takeIf {it!=0.0},speed.toDouble(),altitude,ambiguityDigits=ambiguity,micEStatus=status)
