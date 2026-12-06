@@ -223,7 +223,16 @@ private suspend fun openAprsIsConnection(endpoint: AprsEndpoint): AprsIsConnecti
             val input = socket.openReadChannel()
             val output = socket.openWriteChannel(autoFlush = true)
             return object : AprsIsConnection {
-                override suspend fun readLine(limit: Int) = input.readUTF8Line(limit)
+                override suspend fun readLine(limit: Int): String? {
+                    val decoder = AprsIsLineDecoder(limit)
+                    val octet = ByteArray(1)
+                    while (true) {
+                        val count = input.readAvailable(octet, 0, 1)
+                        if (count < 0) return decoder.finish()
+                        if (count == 0) continue
+                        decoder.accept(octet[0].toInt() and 255)?.let { return it }
+                    }
+                }
                 override suspend fun write(text: String) { output.writeStringUtf8(text) }
                 override fun close() { try { socket.close() } finally { selector.close() } }
             }

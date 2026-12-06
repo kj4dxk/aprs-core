@@ -27,13 +27,14 @@ data class RadioPacket(val source: String, val destination: String, val path: Li
 
         fun address(call: String): Boolean = Regex("[A-Z0-9]{1,6}(-(?:[0-9]|1[0-5]))?").matches(call)
         fun parse(line: String, receiveOnly:Boolean=false): RadioPacket? = runCatching {
-            require(line.length in 5..510 && line.none {it=='\r' || it=='\n' || (!receiveOnly && it.code>127 && !AprsMessages.greek(it)) || it.code==0})
+            require(line.length in 5..510 && line.none {it=='\r' || it=='\n' || (!receiveOnly && (it.code>127 && !AprsMessages.greek(it) || it.code==0))})
             if (!receiveOnly && line.any { it.code > 127 }) require(line.encodeToByteArray().size <= 510)
             val colon=line.indexOf(':'); val arrow=line.indexOf('>')
             require(arrow>0 && colon>arrow)
             val parts=line.substring(arrow+1,colon).split(',').mapIndexed {index,value->if(receiveOnly && index==0)value.uppercase() else value}
             val source=line.substring(0,arrow).let {if(receiveOnly)it.uppercase() else it}
-            fun internetAddress(value:String)=value.length in 1..9 && Regex("[A-Z0-9]+(-[A-Z0-9]{1,2})?").matches(value)
+            fun internetAddress(value:String)=value.length in 1..9 &&
+                (if(receiveOnly) Regex("[A-Z0-9]+(-[A-Z0-9]+)?") else Regex("[A-Z0-9]+(-[A-Z0-9]{1,2})?")).matches(value)
             require(internetAddress(source) && internetAddress(parts.first()))
             require(parts.size<=18 && parts.drop(1).all {it.isNotEmpty() && it.length<=10 && it.all {c->(receiveOnly || c.code < 128) && (c.isLetterOrDigit() || c in "-*")}})
             RadioPacket(source,parts.first(),parts.drop(1),line.substring(colon+1)).also {require(it.payload.isNotEmpty())}

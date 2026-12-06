@@ -19,7 +19,7 @@ object MicE {
         val centered=if(ambiguity==0) digits else digits.take(6-ambiguity)+(if(ambiguity==4) "3000" else "5"+"0".repeat(ambiguity-1))
         val minutes=centered.substring(2).toInt()/100.0
         require(minutes<60)
-        val lat=(centered.take(2).toInt()+minutes/60)*(if(dest[3]>='P') 1 else -1)
+        var lat=(centered.take(2).toInt()+minutes/60)*(if(dest[3]>='P') 1 else -1)
         require(body[1].code in 38..127 && body[2].code in 38..97 && body.substring(3,7).all {it.code in 28..127})
         var degrees=body[1].code-28+(if(dest[4]>='P')100 else 0)
         if(degrees in 180..189)degrees-=80 else if(degrees in 190..199)degrees-=190
@@ -27,7 +27,7 @@ object MicE {
         var hundredths=mins*100+body[3].code-28
         hundredths=when(ambiguity) {1->hundredths/10*10+5;2->hundredths/100*100+50;3->hundredths/1000*1000+500;4->3000;else->hundredths}
         require(degrees in 0..179 && hundredths in 0..5999)
-        val lon=(degrees+hundredths/6000.0)*(if(dest[5]>='P')-1 else 1)
+        var lon=(degrees+hundredths/6000.0)*(if(dest[5]>='P')-1 else 1)
         var speed=(body[4].code-28)*10+(body[5].code-28)/10
         var course=((body[5].code-28)%10)*100+body[6].code-28
         if(speed>=800)speed-=800;if(course>=400)course-=400
@@ -37,7 +37,9 @@ object MicE {
         val custom=dest.take(3).any {it in 'A'..'K'}
         val status=if(custom && dest.take(3).any {it in 'P'..'Z'}) "Unknown" else if(custom) "Custom ${7-bits}" else statuses[7-bits]
         val text=body.drop(9)
-        val altitude=Regex("^[>\\]]?([!-{]{3})}").find(text)?.groupValues?.get(1)?.fold(0) {v,c->v*91+c.code-33}?.minus(10000)?.toDouble()
+        val altitude=Regex("([!-{]{3})}").find(text.replace(Regex("\\|[!-{]{4,14}\\|"),""))?.groupValues?.get(1)?.fold(0) {v,c->v*91+c.code-33}?.minus(10000)?.toDouble()
+        val refined=PositionDao.refine(lat,lon,text,ambiguity,dest[3]>='P',dest[5]>='P')
+        lat=refined.first;lon=refined.second
         AprsStation(call,lat,lon,body[8],body[7],text,now,course.toDouble().takeIf {it!=0.0},speed.toDouble(),altitude,ambiguityDigits=ambiguity,micEStatus=status)
     }.getOrNull()
 

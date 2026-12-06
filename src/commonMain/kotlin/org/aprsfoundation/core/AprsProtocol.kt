@@ -97,7 +97,12 @@ object AprsProtocol {
                 callsign = body.substring(1, end)
                 body.substring(end + 1)
             }
-            else -> return null
+            else -> {
+                // APRS 1.0.1 permits legacy X1J text before !, through byte 40.
+                val start=body.indexOf('!')
+                require(start in 1..39)
+                body.substring(start+1)
+            }
         }
         if (body.length >= 19 && body[4] == '.' && body[14] == '.' && body.take(2).all {it in '0'..'9'}) {
             require(body[7].uppercaseChar() in "NS" && body[17].uppercaseChar() in "EW")
@@ -105,25 +110,11 @@ object AprsProtocol {
             var lon = uncompressed(body.substring(9, 18), 3)
             val ambiguity=body.substring(0,8).count {it==' '}
             require(ambiguity==body.substring(9,18).count {it==' '})
-            if(ambiguity==0) {
-                val dao=Regex("!([Ww])(.)(.)!").find(body.substring(19).replace(Regex("\\|[!-{]{4,14}\\|"),""))
-                if(dao!=null) {
-                    val decimal=dao.groupValues[1]=="W"
-                    fun offset(index:Int):Double? {
-                        val c=dao.groupValues[index][0]
-                        return if(decimal) c.digitToIntOrNull()?.div(60000.0)
-                            else if(c.code in 33..123)(c.code-33)/91.0/6000.0 else null
-                    }
-                    val a=offset(2);val b=offset(3)
-                    if(a!=null && b!=null) {
-                        lat+=a*(if(body[7].uppercaseChar()=='S')-1 else 1);lon+=b*(if(body[17].uppercaseChar()=='W')-1 else 1)
-                        AprsFix(lat,lon,nowMillis)
-                    }
-                }
-            }
+            val refined=PositionDao.refine(lat,lon,body.substring(19),ambiguity,body[7].uppercaseChar()=='N',body[17].uppercaseChar()=='W')
+            lat=refined.first;lon=refined.second
             AprsStation(callsign, lat, lon, body[8], body[18], body.substring(19), nowMillis,ambiguityDigits=ambiguity)
         } else {
-            require(body.length >= 13 && body[0] in "/\\0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+            require(body.length >= 13 && body[0] in "/\\0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghij")
             fun base91(start: Int): Long = body.substring(start, start + 4).fold(0L) { total, c ->
                 require(c.code in 33..123)
                 total * 91 + c.code - 33
@@ -133,7 +124,8 @@ object AprsProtocol {
             AprsFix(lat, lon, nowMillis)
             val c=body[10].code-33;val speed=body[11].code-33;val type=body[12].code-33
             val altitudeMode=type in 0..63 && type and 0x18 == 0x10
-            AprsStation(callsign, lat, lon, body[0], body[9], body.substring(13), nowMillis,
+            val table=if(body[0] in 'a'..'j') '0'+(body[0]-'a') else body[0]
+            AprsStation(callsign, lat, lon, table, body[9], body.substring(13), nowMillis,
                 if(!altitudeMode && c in 0..89 && speed in 0..89 && body[9]!='_') c*4.0 else null,
                 if(!altitudeMode && c in 0..89 && speed in 0..89 && body[9]!='_') kotlin.math.exp(speed*kotlin.math.ln(1.08))-1 else null,
                 if(altitudeMode && c in 0..90 && speed in 0..90) kotlin.math.exp((c*91+speed)*kotlin.math.ln(1.002))*0.3048 else null)
