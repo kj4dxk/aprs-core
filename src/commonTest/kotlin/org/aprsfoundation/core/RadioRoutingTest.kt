@@ -16,6 +16,16 @@ class RadioRoutingTest {
         val bad=Ax25Ui.encode(p);bad[28]=0 // Reject connected-mode / non-UI control.
         assertNull(Ax25Ui.decode(bad))
     }
+    @Test fun ax25ReceivePaddingPreservesTheInformationField() {
+        val expected=packet("SV1UY-2>S7UV00,WIDE2-2:'3K l  K\\]  (92) ")
+        val header=Ax25Ui.encode(expected).dropLast(expected.payload.length).toByteArray()
+        val info=expected.payload.encodeToByteArray()
+        val frame=header+byteArrayOf(13,10)+info+byteArrayOf(13,10,0)
+        assertEquals(expected,KissDecoder(0).accept(Kiss.command(0,0,frame)).singleOrNull())
+        assertEquals(expected.payload+"\u0000"+expected.payload,Ax25Ui.decode(header+info+byteArrayOf(0)+info)?.payload)
+        assertNull(Ax25Ui.decode(header+info+byteArrayOf(13)+info))
+        assertNull(Ax25Ui.decode(header+byteArrayOf(13,10,0)))
+    }
     @Test fun agwSplitHeaderAndPayload() {
         val p=packet("N0CALL>APRS:>test");val bytes=Agw.packet(2,p);val decoder=AgwDecoder()
         assertTrue(decoder.accept(bytes.copyOfRange(0,20)).isEmpty())

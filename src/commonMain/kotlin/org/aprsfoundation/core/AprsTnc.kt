@@ -13,6 +13,9 @@ class AprsTnc(val protocol: Protocol, channel: Int = 0) {
         })
     }
     private val kiss = KissDecoder(channel.takeIf { protocol == Protocol.KISS } ?: 0)
+    var rejectedKissFrame: ((ByteArray)->Unit)?
+        get()=kiss.rejectedDataFrame
+        set(value){kiss.rejectedDataFrame=value}
     var diagnostic: ((String) -> Unit)? = null
     init {
         kiss.hardwareResponse = { data ->

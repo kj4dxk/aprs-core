@@ -77,20 +77,26 @@ object Ax25Ui {
         require(addresses.size>=2 && offset+2<bytes.size && bytes[offset].toInt()==3 && bytes[offset+1].toInt() and 255==240)
         val payload=bytes.drop(offset+2).map {(it.toInt() and 255).toChar()}.joinToString("")
         require(payload.length<=256)
-        RadioPacket.parse(RadioPacket(addresses[1],addresses[0],addresses.drop(2),RadioPacket.decodeMonitorText(payload)).line(), receiveOnly = true) ?: error("Invalid payload")
+        // Strip monitor terminators, preserving Mic-E spaces and binary field values.
+        val info=payload.trimStart('\r','\n').trimEnd('\r','\n','\u0000')
+        RadioPacket.parse(RadioPacket(addresses[1],addresses[0],addresses.drop(2),RadioPacket.decodeMonitorText(info)).line(), receiveOnly = true) ?: error("Invalid payload")
     }.getOrNull()
 }
 
 /** Stateful stream decoder tolerates split frames and discards oversized or malformed frames. */
 class KissDecoder(private val channel: Int = 0) {
+    var rejectedDataFrame: ((ByteArray) -> Unit)? = null
     var hardwareResponse: ((ByteArray) -> Unit)? = null
     private val buffer=mutableListOf<Byte>();private var escaped=false;private var discard=true
     init {require(channel in 0..15)}
     fun accept(bytes: ByteArray): List<RadioPacket> = buildList {
         bytes.forEach {byte -> val value=byte.toInt() and 255
             if(value==192) {
-                if(!discard && !escaped && buffer.isNotEmpty() && (buffer[0].toInt() and 255)==(channel shl 4))
-                    Ax25Ui.decode(buffer.drop(1).toByteArray())?.let {add(it)}
+                if(!discard && !escaped && buffer.isNotEmpty() && (buffer[0].toInt() and 255)==(channel shl 4)){
+                    val frame=buffer.drop(1).toByteArray()
+                    val packet=Ax25Ui.decode(frame)
+                    if(packet!=null)add(packet) else rejectedDataFrame?.invoke(frame)
+                }
                 if (!discard && !escaped && buffer.firstOrNull()?.toInt()?.and(255) == ((channel shl 4) or 6))
                     hardwareResponse?.invoke(buffer.drop(1).toByteArray())
                 buffer.clear();escaped=false;discard=false
