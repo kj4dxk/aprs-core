@@ -37,12 +37,13 @@ object WxNow {
   fun digits(value:Double?,width:Int)=value?.roundToInt()?.coerceIn(0,("9".repeat(width)).toInt())?.toString()?.padStart(width,'0')?:".".repeat(width)
   return buildString {
    append(digits(weather.windDegrees?.toDouble(),3));append('/');append(digits(weather.windKph?.div(1.609344),3))
-   weather.gustKph?.let {append("g"+digits(it/1.609344,3))}
-   weather.temperatureC?.let {val f=(it*1.8+32).roundToInt();append("t"+if(f<0)"-"+(-f).coerceAtMost(99).toString().padStart(2,'0') else f.coerceAtMost(999).toString().padStart(3,'0'))}
+   append("g"+digits(weather.gustKph?.div(1.609344),3))
+   append("t")
+   if(weather.temperatureC==null)append("...") else {val f=(weather.temperatureC*1.8+32).roundToInt();append(if(f<0)"-"+(-f).coerceAtMost(99).toString().padStart(2,'0') else f.coerceAtMost(999).toString().padStart(3,'0'))}
+   weather.rainHourMm?.let {append("r"+digits(it/0.254,3))};weather.rainDayMm?.let {append("p"+digits(it/0.254,3))}
+   weather.rainMidnightMm?.let {append("P"+digits(it/0.254,3))}
    weather.humidity?.let {append("h"+(if(it==100)0 else it).toString().padStart(2,'0'))}
    weather.pressureHpa?.let {append("b"+digits(it*10,5))}
-   weather.rainMidnightMm?.let {append("P"+digits(it/0.254,3))}
-   weather.rainHourMm?.let {append("r"+digits(it/0.254,3))};weather.rainDayMm?.let {append("p"+digits(it/0.254,3))}
   }
     }
 }
