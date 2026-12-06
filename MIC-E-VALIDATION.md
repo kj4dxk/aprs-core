@@ -25,6 +25,14 @@ coordinates, whereas this parser retains strict coordinate validation.
 Another 60 packets were rejected by the reference and two had its `invalid`
 format. These figures describe this capture, not exhaustive protocol coverage.
 
+An application-level replay also identified malformed numeric positions being
+misinterpreted as compressed coordinates. Compressed reports cannot begin with
+a digit: numeric overlays use `a`–`j`. Rejecting digit-led compressed data prevents
+33 malformed reports in this capture from producing fabricated coordinates.
+Four valid raw NMEA reports rejected as unsupported by the reference remain
+supported by this core, as do valid positions whose Internet header identifiers
+the reference rejects.
+
 Corrections include Mic-E altitude following radio-identification prefixes,
 DAO precision shared with uncompressed positions, compressed `a`–`j` numeric
 overlays, Internet identifiers with longer suffixes within the nine-character

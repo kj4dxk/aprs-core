@@ -72,4 +72,10 @@ class MicELivePacketsTest {
         // Retain strict coordinate validation rather than invent a location.
         assertNull(AprsProtocol.parse("N0CALL>APRS:!1488.93NU09062.91W#",0))
     }
+
+    @Test fun malformedNumericPositionsCannotFallThroughToCompressedCoordinates() {
+        for(body in listOf("!48.640815/8.627701I", "!12051.13ND05614.36W&", "!312057.00ND641444.40E&")) {
+            assertNull(AprsProtocol.parse("N0CALL>APRS:$body",0),body)
+        }
+    }
 }

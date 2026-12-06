@@ -114,7 +114,7 @@ object AprsProtocol {
             lat=refined.first;lon=refined.second
             AprsStation(callsign, lat, lon, body[8], body[18], body.substring(19), nowMillis,ambiguityDigits=ambiguity)
         } else {
-            require(body.length >= 13 && body[0] in "/\\0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghij")
+            require(body.length >= 13 && body[0] in "/\\ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghij")
             fun base91(start: Int): Long = body.substring(start, start + 4).fold(0L) { total, c ->
                 require(c.code in 33..123)
                 total * 91 + c.code - 33
