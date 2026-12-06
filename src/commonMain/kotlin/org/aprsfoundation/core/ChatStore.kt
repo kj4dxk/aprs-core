@@ -161,14 +161,25 @@ open class ChatStore(
         changed()
     }
 
-    override suspend fun pending(account: String): List<PendingChat> = access {
+    override suspend fun pending(account: String): List<PendingChat> = pending(account,null)
+
+    /** Select the next eligible row before applying the outbox limit. Hosts can reserve service peers for APRS-IS. */
+    suspend fun pending(account:String,routes:Set<String>?,internetOnlyPeers:Set<String> = emptySet()):List<PendingChat> = access {
         val time = now()
         val cutoff = expireAfterMillis?.let { time - it } ?: Long.MIN_VALUE
         val expired = sql.execute("UPDATE messages SET status='NO_ACK' WHERE account=? AND outgoing=1 AND status IN $active AND (MAX(time,retry_at)<? OR (attempts>=5 AND last_send<?))",
             account, cutoff, time - 30_000)
         if (expired > 0) changed()
-        sql.query("SELECT id,peer,body,wire_id,route,request_ack FROM messages WHERE account=? AND outgoing=1 AND status IN $active AND attempts<5 AND last_send<=? ORDER BY last_send,id LIMIT 1",
-            listOf(account, time - 30_000)) {
+        if(routes?.isEmpty()==true)return@access emptyList()
+        val effectiveRoute=if(internetOnlyPeers.isEmpty()) "route" else
+            "CASE WHEN peer IN (${internetOnlyPeers.joinToString(","){"?"}}) THEN 'is' ELSE route END"
+        val routeFilter=routes?.let {"WHERE effective_route IN (${it.joinToString(","){"?"}})"}.orEmpty()
+        sql.query("""
+            SELECT id,peer,body,wire_id,effective_route,request_ack FROM (
+                SELECT id,peer,body,wire_id,$effectiveRoute AS effective_route,request_ack,last_send
+                FROM messages WHERE account=? AND outgoing=1 AND status IN $active AND attempts<5 AND last_send<=?
+            ) $routeFilter ORDER BY last_send,id LIMIT 1
+        """.trimIndent(), internetOnlyPeers.toList()+listOf(account,time-30_000)+routes.orEmpty()) {
             PendingChat(it.number(0), it.text(1), it.text(2), it.text(3), it.text(4), it.number(5) == 1L)
         }
     }
