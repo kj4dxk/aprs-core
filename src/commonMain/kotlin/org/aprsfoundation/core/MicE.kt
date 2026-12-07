@@ -6,6 +6,13 @@ import kotlin.math.*
 /** APRS 1.0.1 chapter 10. Destination is data, not a software identifier. */
 object MicE {
     val statuses=listOf("Off Duty","En Route","In Service","Returning","Committed","Special","Priority","Emergency")
+    /** The device type byte follows the symbol table in Mic-E status text. */
+    fun messagingCapability(body:String):Boolean? = when(body.getOrNull(9)) {
+        '`', '>', ']' -> true
+        '\'' -> false
+        else -> null
+    }
+
     fun decode(call:String,destination:String,body:String,now:Long):AprsStation?=runCatching {
         val dest=destination.substringBefore('-')
         require(dest.length==6 && body.length>=9 && body[0] in "`'\u001c\u001d")
@@ -65,7 +72,7 @@ object MicE {
             val meters=(p.altitudeMeters.roundToInt()+10000).coerceIn(0,753570)
             listOf(meters/8281,meters/91%91,meters%91).map {(it+33).toChar()}.joinToString("")+"}"
         }else ""
-        val payload="`"+listOf(d,if(m<10)m+60 else m,h,speed/10+(if(speed<200)80 else 0),(speed%10)*10+course/100+4,course%100).map {(it+28).toChar()}.joinToString("")+f.symbol+f.table+altitude+comment
+        val payload="`"+listOf(d,if(m<10)m+60 else m,h,speed/10+(if(speed<200)80 else 0),(speed%10)*10+course/100+4,course%100).map {(it+28).toChar()}.joinToString("")+f.symbol+f.table+(if(f.messaging) "`" else "'")+altitude+comment
         return "$call>$dest,TCPIP*:$payload\r\n"
     }
 }
