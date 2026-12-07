@@ -4,11 +4,16 @@ package org.aprsfoundation.core
 /** APRS101 raw GPS position reports. Reception age is independent of the remote GPS clock. */
 internal object AprsNmeaPosition {
  fun decode(call:String,body:String,now:Long):AprsStation?=runCatching {
-  require(body.length in 10..160 && body.startsWith('$'))
+  require(body.startsWith('$'))
   val star=body.indexOf('*')
+  val end=if(star<0) body.length else star+3
+  require(end in 10..160 && end<=body.length)
+  val comment=body.substring(end)
   if(star>=0) {
-   require(star+3==body.length)
-   require(body.substring(1,star).fold(0){v,c->v xor c.code}==body.substring(star+1).toInt(16))
+   require(comment.isEmpty() || comment.startsWith('/'))
+   val hex=body.substring(star+1,end)
+   require(hex.all {it in "0123456789abcdefABCDEF"})
+   require(body.substring(1,star).fold(0){v,c->v xor c.code}==hex.toInt(16))
   }
   val f=body.substring(1,if(star<0)body.length else star).split(',')
   require(f[0].length==5 && f[0].all {it in 'A'..'Z'})
@@ -37,6 +42,6 @@ internal object AprsNmeaPosition {
    else->return null
   }
   AprsFix(lat,lon,now)
-  AprsStation(call,lat,lon,'/','.',"",now,course,speed,altitude)
+  AprsStation(call,lat,lon,'/','.',comment.removePrefix("/"),now,course,speed,altitude)
  }.getOrNull()
 }

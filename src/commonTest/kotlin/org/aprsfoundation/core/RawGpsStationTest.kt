@@ -1,6 +1,15 @@
 package org.aprsfoundation.core
 import kotlin.test.*
 class RawGpsStationTest {
+ @Test fun tinyTrackCommentAfterChecksum() {
+  val sentence="WB4BYQ-3>APT311:"+ '$' +"GPRMC,235704,A,3242.4514,N,08527.2781,W,000,346,220407,,*0D"
+  val bare=assertNotNull(AprsProtocol.parse(sentence,1))
+  val annotated=assertNotNull(AprsProtocol.parse(sentence+"/Home Station by TinyTrack",1))
+  assertEquals(bare.copy(comment="Home Station by TinyTrack"),annotated)
+  for(bad in listOf(sentence.dropLast(2)+"00/comment",sentence+"F/comment",sentence.dropLast(2)+"+D/comment"))
+   assertNull(AprsProtocol.parse(bad,1))
+ }
+
  @Test fun sameBaseCallDifferentSsidsAndRawGpsAreVisible() {
   val store=AprsStationStore()
   store.receive("N0CALL-1>APRS:!3756.76N/02346.20E-Home",1000)
