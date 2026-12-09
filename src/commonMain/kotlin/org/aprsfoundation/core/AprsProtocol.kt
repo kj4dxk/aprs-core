@@ -107,9 +107,8 @@ object AprsProtocol {
         if (body.length >= 19 && body[4] == '.' && body[14] == '.' && body.take(2).all {it in '0'..'9'}) {
             require(body[7].uppercaseChar() in "NS" && body[17].uppercaseChar() in "EW")
             var lat = uncompressed(body.substring(0, 8), 2)
-            var lon = uncompressed(body.substring(9, 18), 3)
             val ambiguity=body.substring(0,8).count {it==' '}
-            require(ambiguity==body.substring(9,18).count {it==' '})
+            var lon = uncompressed(body.substring(9,18), 3, ambiguity)
             val refined=PositionDao.refine(lat,lon,body.substring(19),ambiguity,body[7].uppercaseChar()=='N',body[17].uppercaseChar()=='W')
             lat=refined.first;lon=refined.second
             AprsStation(callsign, lat, lon, body[8], body[18], body.substring(19), nowMillis,ambiguityDigits=ambiguity)
@@ -132,13 +131,15 @@ object AprsProtocol {
         }
     }.getOrNull()
 
-    private fun uncompressed(value: String, degreesWidth: Int): Double {
+    private fun uncompressed(value: String, degreesWidth: Int, latitudeAmbiguity: Int? = null): Double {
         require(value.substring(0, degreesWidth).all { it in '0'..'9' })
         val raw=value.substring(degreesWidth,value.lastIndex)
         require(raw.length==5 && raw[2]=='.')
         val digits=raw.replace(".","")
-        val ambiguity=digits.count {it==' '}
-        require(ambiguity in 0..4 && digits.take(4-ambiguity).all {it in '0'..'9'} && digits.takeLast(ambiguity).all {it==' '})
+        val blanks=digits.count {it==' '}
+        val ambiguity=latitudeAmbiguity ?: blanks
+        require(blanks in 0..ambiguity && ambiguity<=4 && digits.take(4-blanks).all {it in '0'..'9'} && digits.takeLast(blanks).all {it==' '})
+        require(digits.first()==' ' || digits.first() in '0'..'5')
         val centered=if(ambiguity==0)digits else digits.take(4-ambiguity)+(if(ambiguity==4)"3000" else "5"+"0".repeat(ambiguity-1))
         val degrees = value.substring(0, degreesWidth).toInt()
         val minutes = centered.toInt()/100.0

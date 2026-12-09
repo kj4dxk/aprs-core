@@ -32,6 +32,18 @@ class RemainingProtocolTest {
   }
   assertNull(AprsProtocol.parse("N0CALL>APRS:!490 .50N/07201.  W>",0))
  }
+ @Test fun latitudeAmbiguityAlsoAppliesToFilledLongitude() {
+  val station=assertNotNull(AprsProtocol.parse("VK6PV-1>APMI06,TCPIP*,qAC,T2PERTH:@070000z3149.9 S/11550.71Er PHG5130",0))
+  assertEquals(1,station.ambiguityDigits)
+  assertEquals(-(31+49.95/60),station.latitude,1e-9)
+  assertEquals(115+50.75/60,station.longitude,1e-9)
+  for ((lat,lon) in listOf("4903.  N" to "07201.75W","490 .  N" to "07201.75W","49  .  N" to "07201.75W")) {
+   val s=assertNotNull(AprsProtocol.parse("N0CALL>APRS:!"+lat+"/"+lon+"-",0))
+   assertEquals(listOf(1.50,5.00,30.00)[s.ambiguityDigits-2]/-60-72,s.longitude,1e-9)
+  }
+  for(lon in listOf("11550.X1E","1156 .71E","11560.71E","11550.  E"))
+   assertNull(AprsProtocol.parse("VK6PV-1>APRS:!3149.9 S/"+lon+"r",0))
+ }
  @Test fun malformedMicEIsRejected() {
   for(body in listOf("`","`12345","`(_fn\"Oj!")) assertNull(MicE.decode("N0CALL","S32UPT",body,0))
   assertNull(MicE.decode("N0CALL","SHORT","`(_fn\"Oj/",0))
