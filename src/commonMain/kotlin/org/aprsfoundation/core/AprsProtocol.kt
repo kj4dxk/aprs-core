@@ -16,7 +16,7 @@ data class AprsStation(val callsign: String, val latitude: Double, val longitude
                        val symbolTable: Char, val symbol: Char, val comment: String,
                        val heardAtMillis: Long, val courseDegrees: Double? = null,
                        val speedKnots: Double? = null, val altitudeMeters: Double? = null,
-                       val ambiguityDigits: Int = 0, val micEStatus: String? = null, val positionTimeMillis: Long? = null)
+                       val ambiguityDigits: Int = 0, val micEStatus: String? = null, val positionTimeMillis: Long? = null, val deviceName: String? = null)
 
 /** Wire-format code independent of Android, sockets, and device clocks. */
 object AprsProtocol {
@@ -64,8 +64,11 @@ object AprsProtocol {
 
     /** Position reports including Mic-E and centered ambiguity cells. */
     fun parse(line: String, nowMillis: Long): AprsStation? {
-        val content=RadioPacket.parse(line,receiveOnly=true)?.content(receiveOnly=true)?.line()?:return null
-        return parseWire(content,nowMillis)?.let { it.copy(positionTimeMillis=PositionTimestamp.decode(content.substringAfter(':'),nowMillis)) }
+        val packet=RadioPacket.parse(line,receiveOnly=true)?.content(receiveOnly=true) ?: return null
+        return parseWire(packet.line(),nowMillis)?.let {
+            it.copy(positionTimeMillis=PositionTimestamp.decode(packet.payload,nowMillis),
+                deviceName=DeviceRegistry.catalog.identify(packet.destination,packet.payload))
+        }
     }
     private fun parseWire(line: String, nowMillis: Long): AprsStation? = runCatching {
         require(line.length <= 510 && line.none { it == '\r' || it == '\n' })
