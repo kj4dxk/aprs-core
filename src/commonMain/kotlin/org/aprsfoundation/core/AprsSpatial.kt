@@ -11,7 +11,7 @@ data class StationDetails(val course:Double?,val speedKnots:Double?,val altitude
 /** Protocol geometry has no dependency on a map renderer, desktop API or device clock. */
 object AprsSpatial {
     private val motion=Regex("^(\\d{3})/(\\d{3})")
-    private val altitude=Regex("/A=(-\\d{5}|\\d{6})(?!\\d)")
+    private val altitude=Regex("/A=(-\\d{5}|\\d{6})")
     private val phg=Regex("^(PHG|DFS)([0-9])([0-9:;<=>?@A-Z])([0-9])([0-8])")
     private val df=Regex("^(?:\\d{3}/\\d{3}|\\.\\.\\./\\.\\.\\.|VVV/VVV)/(\\d{3})/([0-9])([0-9])([0-9])")
     fun details(s:AprsStation):StationDetails {

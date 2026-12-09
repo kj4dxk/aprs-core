@@ -42,7 +42,10 @@ object WxNow {
    if(weather.temperatureC==null)append("...") else {val f=(weather.temperatureC*1.8+32).roundToInt();append(if(f<0)"-"+(-f).coerceAtMost(99).toString().padStart(2,'0') else f.coerceAtMost(999).toString().padStart(3,'0'))}
    weather.rainHourMm?.let {append("r"+digits(it/0.254,3))};weather.rainDayMm?.let {append("p"+digits(it/0.254,3))}
    weather.rainMidnightMm?.let {append("P"+digits(it/0.254,3))}
-   weather.humidity?.let {append("h"+(if(it==100)0 else it).toString().padStart(2,'0'))}
+   weather.humidity?.takeIf { it > 0.0 && it <= 100.0 }?.let {
+    val percent=it.roundToInt().coerceAtLeast(1)
+    append("h"+(percent % 100).toString().padStart(2,'0'))
+   }
    weather.pressureHpa?.let {append("b"+digits(it*10,5))}
   }
     }

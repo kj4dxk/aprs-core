@@ -3,7 +3,38 @@ package org.aprsfoundation.core
 
 /** APRS101 raw GPS position reports. Reception age is independent of the remote GPS clock. */
 internal object AprsNmeaPosition {
- fun decode(call:String,body:String,now:Long):AprsStation?=runCatching {
+ // GPS destination mnemonics in APRS101 Appendix 2, in symbol-code order.
+ private val destinations = buildMap<String, Pair<Char,Char>> {
+  fun group(primary:Char, alternate:Char, suffixes:CharRange, first:Char) {
+   suffixes.forEachIndexed { index, suffix ->
+    put("$primary$suffix", '/' to first + index)
+    put("$alternate$suffix", '\\' to first + index)
+   }
+  }
+  group('B','O','B'..'P','!')
+  group('P','A','0'..'9','0')
+  group('M','N','R'..'X',':')
+  group('P','A','A'..'Z','A')
+  group('H','D','S'..'X','[')
+  group('L','S','A'..'Z','a')
+  group('J','Q','1'..'4','{')
+ }
+
+ private fun symbol(destination:String):Pair<Char,Char>? {
+  val address=destination.substringBefore('-')
+  if (address.take(3) !in listOf("GPS","SPC","SYM")) return null
+  val code=address.drop(3)
+  if (code.length==3 && address.startsWith("GPS") && code[0] in "CE" && code.drop(1).all {it in '0'..'9'}) {
+   val index=code.drop(1).toInt()
+   return if(index in 1..94) (if(code[0]=='C') '/' else '\\') to (' '+index) else null
+  }
+  if(code.length !in 2..3) return null
+  val base=destinations[code.take(2)] ?: return null
+  val overlay=code.getOrNull(2) ?: return base
+  return if(base.first=='\\' && (overlay in '0'..'9' || overlay in 'A'..'Z')) overlay to base.second else null
+ }
+
+ fun decode(call:String,destination:String,body:String,now:Long):AprsStation?=runCatching {
   require(body.startsWith('$'))
   val star=body.indexOf('*')
   val end=if(star<0) body.length else star+3
@@ -42,6 +73,7 @@ internal object AprsNmeaPosition {
    else->return null
   }
   AprsFix(lat,lon,now)
-  AprsStation(call,lat,lon,'/','.',comment.removePrefix("/"),now,course,speed,altitude)
+  val (table,icon)=symbol(destination) ?: ('/' to '.')
+  AprsStation(call,lat,lon,table,icon,comment.removePrefix("/"),now,course,speed,altitude)
  }.getOrNull()
 }

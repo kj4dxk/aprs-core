@@ -3,7 +3,7 @@ import kotlin.test.*
 class AprsObservationsTest {
  @Test fun weatherUnitsAndMissingFields() {
   val w=assertNotNull(AprsObservations.weather("N0CALL>APRS:_11201400c180s010g020t032r001p010h00b10132",1))
-  assertEquals(0.0,w.temperatureC);assertEquals(100,w.humidity);assertEquals(1013.2,w.pressureHpa);assertEquals(0.254,w.rainHourMm)
+  assertEquals(0.0,w.temperatureC);assertEquals(100.0,w.humidity);assertEquals(1013.2,w.pressureHpa);assertEquals(0.254,w.rainHourMm)
   assertNull(AprsObservations.weather("N0CALL>APRS:>comment t032",1))
  }
  @Test fun telemetryMetadataAndBulletins() {

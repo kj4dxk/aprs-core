@@ -6,13 +6,13 @@ import kotlin.test.*
 
 class WxNowTest {
     @Test fun unknownWindGustAndTemperatureKeepRequiredWeatherSlots() {
-        val weather=AprsWeather("N0CALL",0,null,null,null,null,70,null,null,null)
+        val weather=AprsWeather("N0CALL",0,null,null,null,null,70.0,null,null,null)
         assertEquals(".../...g...t...h70",WxNow.weatherFields(weather))
         val report=BeaconPackets.position("N0CALL",BeaconPosition(AprsFix(49.2,-122.9,0)),
             BeaconFormat(symbol='_',courseSpeed=false,altitude=false),WxNow.weatherFields(weather))
         val packet=RadioPacket.parse(report.trimEnd())!!
         val received=Ax25Ui.decode(Ax25Ui.encode(packet))!!
-        assertEquals(70,AprsObservations.weather(received.line(),0)?.humidity)
+        assertEquals(70.0,AprsObservations.weather(received.line(),0)?.humidity)
         assertNull(AprsObservations.weather(received.line(),0)?.temperatureC)
     }
     private val data = "36/002g003t043r002p005P005h99b10044"
@@ -28,7 +28,7 @@ class WxNowTest {
         assertContains(packet,"b10044")
         val rf = RadioPacket.parse(packet.trimEnd())!!.copy(path=listOf("WIDE1-1"))
         val received = Ax25Ui.decode(Ax25Ui.encode(rf))!!
-        assertEquals(99,AprsObservations.weather(received.line(),now)?.humidity)
+        assertEquals(99.0,AprsObservations.weather(received.line(),now)?.humidity)
     }
 
     @Test fun invalidFieldsAndStaleOrFutureTimestampsAreDiagnosed() {
