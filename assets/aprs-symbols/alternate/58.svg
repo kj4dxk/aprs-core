@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate X (0x58)</title>
+  <rect x="0.9" y="0.9" width="15.2" height="15.2" rx="1" fill="#150082"/>
+  <g transform="translate(4.15 3.4) scale(1.7)">
+  <path d="M0 5V0h1.7a1.25 1.25 0 0 1 0 2.5H0m1.5 0L3 5" fill="none" stroke="#fff" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(10.33 9.25) scale(0.88)">
+  <path d="M0 0l3 5M3 0 0 5" fill="none" stroke="#fff" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

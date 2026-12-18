@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate m (0x6D)</title>
+  <path d="M8.5 15.7v-4.2" fill="none" stroke="#111" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="1.1" y="3.55" width="14.8" height="8.15" rx="1" fill="#111"/>
+  <rect x="2" y="4.45" width="13" height="6.35" rx="0.45" fill="#fff"/>
+  <g transform="translate(4.1155 5.625) scale(0.79)">
+  <path d="M1.5 2.35C-.5 2.35-.4 0 1.5 0s2 2.35 0 2.35c-2.2 0-2.1 2.65 0 2.65s2.2-2.65 0-2.65Z" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(7.315 5.625) scale(0.79)">
+  <path d="M1.5 2.35C-.5 2.35-.4 0 1.5 0s2 2.35 0 2.35c-2.2 0-2.1 2.65 0 2.65s2.2-2.65 0-2.65Z" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(10.5145 5.625) scale(0.79)">
+  <path d="M1.5 2.35C-.5 2.35-.4 0 1.5 0s2 2.35 0 2.35c-2.2 0-2.1 2.65 0 2.65s2.2-2.65 0-2.65Z" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

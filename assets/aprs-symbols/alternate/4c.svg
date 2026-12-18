@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate L (0x4C)</title>
+  <path d="M4.3 15.7h8.4M5.1 15.7 8.5 3.2l3.4 12.5M6.1 12.3h4.8L7.1 8.8h2.8" fill="none" stroke="#a6a6a6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="8.5" cy="3.5" r="1.15" fill="#a6a6a6"/>
+  <path d="M2 2h4m-4 3 4-1m5-2h4m-4 2 4 1" fill="none" stroke="#ff8b29" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="1" y="14.1" width="15" height="1.5" rx="0.4" fill="#8e4a29"/>
+</svg>

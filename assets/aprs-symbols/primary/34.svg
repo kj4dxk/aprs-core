@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary 4 (0x34)</title>
+  <rect x="0.9" y="0.9" width="15.2" height="15.2" rx="3.2" fill="#fff000"/>
+  <g transform="translate(5.575 3.625) scale(1.95)">
+  <path d="M2.35 5V0L0 3.45h3" fill="none" stroke="#858585" stroke-width="0.72" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary T (0x54)</title>
+  <rect x="2.45" y="1.4" width="13.1" height="13.3" rx="1" fill="#111"/>
+  <rect x="1.4" y="2.5" width="12.9" height="13.2" rx="0.9" fill="#b96930"/>
+  <rect x="2.5" y="3.55" width="10.7" height="10.9" rx="1.1" fill="#111"/>
+  <rect x="3.35" y="4.4" width="9" height="9.2" rx="1" fill="#b6bdb7"/>
+  <circle cx="7.85" cy="9" r="3.4" fill="#111"/>
+  <circle cx="7.85" cy="9" r="2.9" fill="#f9e478"/>
+  <path d="M6.4 9.55q1.45 1.25 2.9 0" fill="none" stroke="#111" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="6.8" cy="8" r="0.4" fill="#111"/>
+  <circle cx="8.9" cy="8" r="0.4" fill="#111"/>
+</svg>

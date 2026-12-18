@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate d (0x64)</title>
+  <g transform="translate(5.6095 2.25) scale(0.82)">
+  <path d="M0 0h.5a2.5 2.5 0 0 1 0 5H0Z" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(8.9305 2.25) scale(0.82)">
+  <path d="M0 0l3 5M3 0 0 5" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(3.8 4.7) scale(.55)">
+  <path d="M8.5 2v13M2 8.5h13" fill="none" stroke="#777" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.5 3v11M3 8.5h11" fill="none" stroke="#111" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="8.5" cy="8.5" r="1.85" fill="#e00000"/>
+  </g>
+</svg>

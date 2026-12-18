@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary W (0x57)</title>
+  <circle cx="8.5" cy="8.5" r="7.2" fill="#0000ce"/>
+  <path fill="#fff" d="M1.2 8.35 3.1 6.6l1.65 1.1 1.5-1.75L8.5 8l2-1.9 1.6 1.6 1.8-.85 1.85 1.5-1.8 1.65-1.85-.75-1.6 1.75L8.5 9.1 6.25 11l-1.5-1.3-1.65.8Z"/>
+</svg>

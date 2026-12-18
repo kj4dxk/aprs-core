@@ -4,7 +4,10 @@ version = "0.2.0"
 repositories { mavenCentral() }
 kotlin { jvmToolchain(17) }
 sourceSets {
-    main { kotlin.srcDir("src/commonMain/kotlin") }
+    main {
+        kotlin.srcDir("src/commonMain/kotlin")
+        resources.srcDir("assets")
+    }
     test { kotlin.srcDirs("src/commonTest/kotlin", "src/jvmTest/kotlin") }
 }
 dependencies {

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate T (0x54)</title>
+  <path fill="#261389" d="M4.2 12.2a3.25 3.25 0 0 1-.9-6.37A4.35 4.35 0 0 1 11.6 5a3.6 3.6 0 1 1 1.45 7.2Z"/>
+  <path d="M5 5.3q2-1 5-.5m1.6.3 1.4.65" fill="none" stroke="#fff" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(4.5 8.4) scale(.55 .48)">
+  <path fill="#370ca5" d="M13.75.6 7.15 7.1H4.8L.8 16.4l6.55-5.65h2L16.25.6Z"/>
+  <path fill="#370ca5" d="M13.95 1.65 7.75 8.1h-2.4L2.8 13.8l4.15-4.05H8.9l5.75-8.1Z"/>
+  </g>
+</svg>

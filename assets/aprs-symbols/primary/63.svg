@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary c (0x63)</title>
+  <path fill="#111" d="M1.1 1.1h14.8v14.8H1.1Z"/>
+  <path fill="#008900" d="M2.2 14.8 14.8 2.2v12.6Z"/>
+  <path fill="#fff" d="M2.2 2.2h12.6L2.2 14.8Z"/>
+</svg>

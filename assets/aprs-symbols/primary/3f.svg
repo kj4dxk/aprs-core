@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary ? (0x3F)</title>
+  <rect x="10.15" y="2.65" width="5.45" height="11.8" rx="0.45" fill="#111"/>
+  <rect x="10.75" y="3.3" width="4.25" height="10.4" rx="0.3" fill="#aaa"/>
+  <path d="M11.4 4.8h2.9m-2.9 1.25h2.9m-2.9 1.25h2.9" fill="none" stroke="#858585" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="1.2" y="8.2" width="8.95" height="5.3" rx="0.45" fill="#555"/>
+  <rect x="2.05" y="8.95" width="7.2" height="3.5" rx="0.35" fill="#2727cc"/>
+  <path d="M3 14.15h6" fill="none" stroke="#111" stroke-width="0.98" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

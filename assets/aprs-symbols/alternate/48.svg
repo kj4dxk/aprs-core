@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate H (0x48)</title>
+  <path d="M2 2l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 2l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 2l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 6l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 6l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 6l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2 10l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 10l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 10l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 14l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 14l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 14l.6 1.2" fill="none" stroke="#9f9f86" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(2.36425 6.475) scale(0.81)">
+  <path d="M0 0v5M3 0v5M0 2.5h3" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(5.64475 6.475) scale(0.81)">
+  <path d="M0 5 1.5 0 3 5M.6 3.2h1.8" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(8.92525 6.475) scale(0.81)">
+  <path d="M0 0h3L0 5h3" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(12.2058 6.475) scale(0.81)">
+  <path d="M3 0H0v5h3M0 2.5h2.4" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

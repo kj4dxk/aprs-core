@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate G (0x47)</title>
+  <path d="M2.4 9.3h12.2L8.5 15Z" fill="none" stroke="#111" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8.5 2.1v5.5M5.9 3.5l5.2 2.7m0-2.7L5.9 6.2" fill="none" stroke="#111" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

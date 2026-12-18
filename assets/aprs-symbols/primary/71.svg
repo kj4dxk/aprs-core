@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary q (0x71)</title>
+  <rect x="1" y="1" width="15" height="15" rx="0.3" fill="#111"/>
+  <rect x="2.0" y="2.0" width="5.75" height="5.75" rx="0.15" fill="#ccc"/>
+  <rect x="2.0" y="8.5" width="5.75" height="5.75" rx="0.15" fill="#ccc"/>
+  <rect x="8.5" y="2.0" width="5.75" height="5.75" rx="0.15" fill="#ccc"/>
+  <rect x="8.5" y="8.5" width="5.75" height="5.75" rx="0.15" fill="#ccc"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate - (0x2D)</title>
+  <path fill="#111" d="M.8 8.2 8.5 1.2l7.7 7h-1.85v7.9H2.65V8.2Z"/>
+  <rect x="4.1" y="8.25" width="8.8" height="6.15" rx="0.35" fill="#009cf0"/>
+  <rect x="6" y="9.5" width="1.25" height="1.45" rx="0" fill="#111"/>
+  <rect x="9.75" y="9.5" width="1.25" height="1.45" rx="0" fill="#111"/>
+  <rect x="7.75" y="12" width="1.65" height="2.4" rx="0" fill="#111"/>
+  <g transform="translate(1.7 -.8) scale(.8 .48)">
+  <path fill="#111" d="M8.5.45c.7 0 1.02.63 1.02 1.45v4.42l6.62 3.85v1.54L9.52 9.57v4.05l2.4 1.5v1l-3.42-.82-3.42.82v-1l2.4-1.5V9.57L.86 11.71v-1.54l6.62-3.85V1.9C7.48 1.08 7.8.45 8.5.45Z"/>
+  </g>
+</svg>

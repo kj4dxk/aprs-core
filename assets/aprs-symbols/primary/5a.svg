@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary Z (0x5A)</title>
+  <path d="M2 15.6V2" fill="none" stroke="#111" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="2.65" y="2.2" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="2.65" y="3.9000000000000004" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="2.65" y="5.6" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="2.65" y="7.3" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="2.65" y="9.0" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="4.55" y="2.2" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="4.55" y="3.9000000000000004" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="4.55" y="5.6" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="4.55" y="7.3" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="4.55" y="9.0" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="6.449999999999999" y="2.5" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="6.449999999999999" y="4.2" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="6.449999999999999" y="5.8999999999999995" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="6.449999999999999" y="7.6" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="6.449999999999999" y="9.3" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="8.35" y="2.5" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="8.35" y="4.2" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="8.35" y="5.8999999999999995" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <rect x="8.35" y="7.6" width="1.92" height="1.72" rx="0" fill="#111"/>
+  <rect x="8.35" y="9.3" width="1.92" height="1.72" rx="0" fill="#ddd"/>
+  <path fill="#008900" d="M11 3.2h2.2l2.7 2.25v8l-2.7-2.05H11Z"/>
+  <path d="M11 7.8h3.4" fill="none" stroke="#ffeb00" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

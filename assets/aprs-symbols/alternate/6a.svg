@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate j (0x6A)</title>
+  <rect x="0.9" y="9.85" width="15.2" height="4.1" rx="0.75" fill="#a9a9a9"/>
+  <path d="M2 11.85h2m2.5 0h2m2.5 0h2" fill="none" stroke="#111" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="1.2" y="8.05" width="6.05" height="3.15" rx="0.7" fill="#ff6600"/>
+  <rect x="2.9" y="6.25" width="3.4" height="2.55" rx="0.5" fill="#ff6600"/>
+  <path d="M5.75 7.45 9.5 3.1l3.65 5.85" fill="none" stroke="#ff6600" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path fill="#ff6600" d="M12.5 8.3h3.55v1.4q-1.85 1.65-3.55 0Z"/>
+</svg>

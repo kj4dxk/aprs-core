@@ -1,3 +1,8 @@
+2026-12-18: Canonical APRS SVG artwork and native PNG derivatives now live in
+assets/aprs-symbols. See SHARED-ARTWORK.md for consumer integration and generation.
+The core JAR includes these resources; protocol code gains no UI dependency.
+Artwork completeness and derivative integrity have automated JVM tests.
+
 2026-11-20 update: local packet filters, UTC position timestamp reconstruction,
 GSV/GSA diagnostics, base-91 and Mic-E telemetry, Ultimeter weather decoding,
 and email packet splitting. Compiled with APRSERJ64 0.7.0; tests were deliberately

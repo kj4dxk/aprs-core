@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate e (0x65)</title>
+  <path fill="#261389" d="M4.2 12.2a3.25 3.25 0 0 1-.9-6.37A4.35 4.35 0 0 1 11.6 5a3.6 3.6 0 1 1 1.45 7.2Z"/>
+  <path d="M5 5.3q2-1 5-.5m1.6.3 1.4.65" fill="none" stroke="#fff" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(2.452 12.725) scale(0.63)">
+  <path d="M3 .65Q2-.45.8.2-.2.7.25 1.7L2.7 3Q3.6 4 2.2 4.8.9 5.4 0 4.3" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(5.0035 12.725) scale(0.63)">
+  <path d="M0 0v5h3" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(7.555 12.725) scale(0.63)">
+  <path d="M3 0H0v5h3M0 2.5h2.4" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(10.1065 12.725) scale(0.63)">
+  <path d="M3 0H0v5h3M0 2.5h2.4" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(12.658 12.725) scale(0.63)">
+  <path d="M0 0h3M1.5 0v5" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate { (0x7B)</title>
+  <path d="M2 2l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 2l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 2l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 6l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 6l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 6l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2 10l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 10l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 10l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 14l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 14l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 14l.6 1.2" fill="none" stroke="#b1b1a7" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(1.3405 5.275) scale(1.29)">
+  <path d="M3 0H0v5M0 2.5h2.4" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(6.565 5.275) scale(1.29)">
+  <path d="M1.5 0C-.6 0-.6 5 1.5 5S3.6 0 1.5 0Z" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(11.7895 5.275) scale(1.29)">
+  <path d="M3 .6Q2-.4 1 .2-.2.8 0 3t3 1.5v-2H1.7" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

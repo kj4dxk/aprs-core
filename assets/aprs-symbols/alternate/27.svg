@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate &#x27; (0x27)</title>
+  <path fill="#e00000" d="M1 15.1c2.5-1.2.8-3.4 2.4-5 1.1 1.4 2 1 2.2-.3.5-2.2-.3-3.7 1.4-5.1 0 2.3 2.25 2.1 2.3 5.5.9-.35 1.6-2.9 1.1-4.7 2.3 1.65 4.8 4.7 2.9 8.3l2.7 1.3Z"/>
+  <path fill="#ffeb00" d="M4.2 15.1q-.1-1.8 1.1-2.7.6 1.5 1.2.1l1.4-2.9q.7 2.3 1.35 2.9l1.5-1.55q1.65 1.9 1.3 4.15Z"/>
+  <path d="M.8 15.5h15.4" fill="none" stroke="#653827" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

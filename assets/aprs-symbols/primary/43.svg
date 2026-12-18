@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary C (0x43)</title>
+  <path fill="#934f23" d="M.75 8.3q6.5.65 13.9-1.5c-2.9 4.85-9.35 5.75-13.9 1.5Z"/>
+  <circle cx="7.8" cy="6.3" r="1.05" fill="#111"/>
+  <path d="M7.75 7.15 8.5 9m-4-5 7.7 8m-.7-.8 1 1" fill="none" stroke="#111" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

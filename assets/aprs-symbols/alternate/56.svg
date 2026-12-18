@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate V (0x56)</title>
+  <path d="M8.5 4.35 12.2 3 15 7.1l-1.85 3.9-2.05-.2v3.3H5.9v-3.3l-2.05.2L2 7.1 4.8 3ZM5.9 10.8h5.2" fill="none" stroke="#370ca5" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="8.5" cy="8.7" r="0.95" fill="#370ca5"/>
+</svg>

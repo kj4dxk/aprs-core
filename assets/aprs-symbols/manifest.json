@@ -1,0 +1,758 @@
+{
+  "png_pixels": 96,
+  "schema": 1,
+  "symbols": {
+    "alternate/21.svg": {
+      "png_sha256": "3214b43c719c11f49812264fc18eec0350528dfc3ba9f1aede7940c58386dae3",
+      "svg_sha256": "3ce2b62460b24f5627dc329f101c7b1d52c20f7c5ae33e55ad34eeeffccd0638"
+    },
+    "alternate/22.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "7218aadce152a6c6d553021542f3108a775dd480a8c1412f6fbdeeda42ef9b3c"
+    },
+    "alternate/23.svg": {
+      "png_sha256": "6fc8d0426673d3f639af2a84d261767bae33b07d6df728ac8adc3b8f77e89192",
+      "svg_sha256": "d63999708add9a41582e8dd51b7679d50902f9114cade6c8ddf5eb6b31437696"
+    },
+    "alternate/24.svg": {
+      "png_sha256": "41a98c033020d71a73937aea7f136b7461fc93658c91171fba188b8dd8d54c35",
+      "svg_sha256": "37d04bc8d29157ef436a545427c4cb1c8345c97733044fd641b91953de06da2d"
+    },
+    "alternate/25.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "7071b144c120f7477264edfa64678f64b9a0aca86409f3a946dafecdb2123f21"
+    },
+    "alternate/26.svg": {
+      "png_sha256": "07cf40d253cdb9a9f43b41618e3dbf9c9679b6086c7e592f64aa910047b8a7b6",
+      "svg_sha256": "54e5616ad679cc6d8da53505e836ee3cbbea9cf79475b8a1bb021e3d040c4f81"
+    },
+    "alternate/27.svg": {
+      "png_sha256": "76002ff6f81cb4c45e68d8718489e3618333054956518e41a893b3d35cef755c",
+      "svg_sha256": "f332f8df1c219d2b8ba961868cf8281076c1a2c6f8f1c173393727b736c5a6ea"
+    },
+    "alternate/28.svg": {
+      "png_sha256": "9476d2f0f59ee696ad65e8e720d0995d6863e6033dbfd6661366646df242398c",
+      "svg_sha256": "c92f91cac891d3ad6666e4701d38b89dafec0f2d7e02ce82f30981076088b222"
+    },
+    "alternate/29.svg": {
+      "png_sha256": "f7f7dfdf165dc0cc974ded6f008780a7ff05e38b7085f8436672a195413047f1",
+      "svg_sha256": "a47910b2e7023b1c552226a448b63a037b0c36755ff6a0a13f701978457c7886"
+    },
+    "alternate/2a.svg": {
+      "png_sha256": "d2a902c0265523d7df0816e906584d012ca0264a02a5df65966b9c11f77f839a",
+      "svg_sha256": "633bfc0bc6852c77798c48f1fce72a9be1b58e6e4328f5c543bd1474acc62086"
+    },
+    "alternate/2b.svg": {
+      "png_sha256": "260dfe531dced43a5e5c053818d61a8b30c3e055579c45aa0958c0058ca0c316",
+      "svg_sha256": "8f2652e86133b79b6e7fb099a0f71c2f359b1ba12075a489392590fb6b4b1c93"
+    },
+    "alternate/2c.svg": {
+      "png_sha256": "2eae77d942dce1726f20eeda465b5899d7db7e1af379c1fd4e0a3ed282cb54a2",
+      "svg_sha256": "670c32594e0ab2fdda6d813309741e203e545693e9b5c0011171da73789a9ebb"
+    },
+    "alternate/2d.svg": {
+      "png_sha256": "91afbb084821c68f9715280662c9352d317a77e0f43094daedddcf2f070adbae",
+      "svg_sha256": "b6685045866d20610f70718ab786b68010e3d542bee8da62fb0a67509a9bba62"
+    },
+    "alternate/2e.svg": {
+      "png_sha256": "31524685138dfbc707eb5bed2ee586115704df5d6721944341be7e5e13221d87",
+      "svg_sha256": "d30f2c4cbc99e1400c5384f8596a4dfa84c1944165fbcf236e2137cc5d8766e8"
+    },
+    "alternate/2f.svg": {
+      "png_sha256": "095fd309868de515c61fb304580147b7c74a85ada0d5829d95f6159d0cb63c59",
+      "svg_sha256": "d56ea5b67d06672d6e3e52205b39841180efa4292eb02c2f573374c2d992ed37"
+    },
+    "alternate/30.svg": {
+      "png_sha256": "101cdc2376ab21ad61416d94a5be3f62cf62b2892c5faab606a4e4e8418922a8",
+      "svg_sha256": "a27ac0053a57ee99155b11dcf2f5a03960b54e485c7e060f384fd37597b55778"
+    },
+    "alternate/31.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "4c10c88b6d281157ca0ddeb34a836b012602be92882b8d17d832b12dfec65774"
+    },
+    "alternate/32.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "0d0fa6f4451d464e3127a700b32f23c0b16c6b73b2546fe932bae5c8a3b9ea3b"
+    },
+    "alternate/33.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "2a1a2f89c93a08659757a91649989fee46b7db3de4a04cb60f3efe8dd7ab581e"
+    },
+    "alternate/34.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "f73f52d070b8e96e1678ea94fd9bcd460cd06e1a4882cc0e254bcd62f24cb06e"
+    },
+    "alternate/35.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "286f910967c72684a1d34234715e4b307f01fa1682acc55f95c24515aeef3127"
+    },
+    "alternate/36.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "bc5feac4b38390dc327a16cf2bf75ddd55755b304f7317afa5b29a876c7b4f5c"
+    },
+    "alternate/37.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "4a67664c7ac3353221e630c6a27a017a39f3d73469075472760f69b97c24c87f"
+    },
+    "alternate/38.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "3e3f8dacb745602b5167adb1d276529aade3797582dd87614e63b66302514f52"
+    },
+    "alternate/39.svg": {
+      "png_sha256": "a6dcfbf7dcfcc1316f32e187d098491e431878ad6a278e2d20979108f9999f87",
+      "svg_sha256": "011fff24689b7a2098fde7395dc7f2432d997223dca7cfa13607afa49ca4637a"
+    },
+    "alternate/3a.svg": {
+      "png_sha256": "0e6908cbef391717bc576c365dedce6c42c8484a87f39b0ed37204782d6ee78c",
+      "svg_sha256": "89cb8a41ba7178a013fda4bf8e40bea0056b36f26104eeb07ee01c444a8e3f13"
+    },
+    "alternate/3b.svg": {
+      "png_sha256": "c955868c25bde885083771bea291838c30ab2698ffd17dba39bed6dadbd83829",
+      "svg_sha256": "a985fbac0d79599782d7b07cdeaa7fe16be59e1afb8b3314b7135636a1e34cf5"
+    },
+    "alternate/3c.svg": {
+      "png_sha256": "6451ddd615d2bf431152ffc5f124667efe444249ce5898410a95aa6a406574f7",
+      "svg_sha256": "55b4a33317b05eda121b085b7a87bd7baf52ba93f78847d1a2918359b024c3be"
+    },
+    "alternate/3d.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "30e10944751d203251f9fd5f4f142fb2d5eef92f8ffa43b2e3a8967ff9266dce"
+    },
+    "alternate/3e.svg": {
+      "png_sha256": "a8bd1eb8f75d0eae41c29dbf34f5390757e7f7c47287542f74d37497142a735b",
+      "svg_sha256": "cafd38dd7abe84d7c44a67b1b020a3ea7fd80e8c907e860b6bd41f611695a5d1"
+    },
+    "alternate/3f.svg": {
+      "png_sha256": "61b376bc43d364f1e4dd6f148d97222d0b3798955d183c829cda81e397f086b2",
+      "svg_sha256": "7111ef4096daf0bb39826e8cf13e23a1834870cac48eb83e254033eb0839032a"
+    },
+    "alternate/40.svg": {
+      "png_sha256": "12e441029646d28e056b469f09327ff6187f8b197c064dfbe716ade8612ddd7a",
+      "svg_sha256": "0d1cc6b9da6af9a44054d37bbc4aa6734865dec143c6f9b9826a294e49b8031e"
+    },
+    "alternate/41.svg": {
+      "png_sha256": "d657b286514982255501bd004a020496045e74c794b9963cee34f7946e3383e4",
+      "svg_sha256": "8edfb10eb7fec71840304f50dc86e6901a8fb9aac1ab5b5216e5b1d65441c155"
+    },
+    "alternate/42.svg": {
+      "png_sha256": "f01114002abf1bc65f684c7184532bdd9dc41ffd207f38c583cbdb80257203f1",
+      "svg_sha256": "365e0f38d1ccdc3320c32639f83126014600637a0df556ae9395293afb57e102"
+    },
+    "alternate/43.svg": {
+      "png_sha256": "ad0791f4969865c377cbcf1a1b32dbe72af98aefa47f607feaef96c86bcb943d",
+      "svg_sha256": "df362cf00633e2aebe291e993b8ce0d4c73bc0f80aba9ff5e6041fefaf631a2a"
+    },
+    "alternate/44.svg": {
+      "png_sha256": "075645371e1a5a7e277f220c203e72f216843856c022b90b915324a95cd93418",
+      "svg_sha256": "f128565c63ee16cd169a58a81acec3833d154c71db5ca65303e136c123aec5a4"
+    },
+    "alternate/45.svg": {
+      "png_sha256": "d97d986d90b2fa68219007ce100e62606d0cb06f5faf85067c539f87b4552f9b",
+      "svg_sha256": "c01315d535b6a5ee0f441880e7b12cfcdce9f850c13e9adb3d80ca27492c436f"
+    },
+    "alternate/46.svg": {
+      "png_sha256": "70e664789d3bc8c57f0d4bd98423145e9ce11cbdb42e42aa2ac21a82f8f503b8",
+      "svg_sha256": "09fc03897e8283ad6284b6e132e4005bcf14b12b21a28aec06f6ea2f28212221"
+    },
+    "alternate/47.svg": {
+      "png_sha256": "4417770e96cfd569bd5f74e42f50729587006404bc8fc15c638482a04bff69d6",
+      "svg_sha256": "910ce6cbf45f378abcf9c115d403a59667caf0237f9cf1f96d03c0901ade7029"
+    },
+    "alternate/48.svg": {
+      "png_sha256": "5036655dc748b90a135be1944fcd9aa7d517d4b2a7f7e1c6120e9f49683877f8",
+      "svg_sha256": "1a545b4659e701be296fa96c2c092dafffd80b26650e7a93d013efd3f765994b"
+    },
+    "alternate/49.svg": {
+      "png_sha256": "37e9797322f8793874cd425e14c595087ecf1affa12245c28942fcbd63c87fbb",
+      "svg_sha256": "090e522fd89640c373e243f3cc123092c73d7403c1e93518fdf1f69ab895658c"
+    },
+    "alternate/4a.svg": {
+      "png_sha256": "d7db0752c8812216862ed8c8154f7e10653c4e5c649c13a30d442788702aa29e",
+      "svg_sha256": "43c1614a64de9d8b2814ab4264f230e310b20766b66deeac8ca6bdf7092ba906"
+    },
+    "alternate/4b.svg": {
+      "png_sha256": "c8176435569f884d161a6162dd6637c4a664a982c03cd4677f1ed95fab1f94e4",
+      "svg_sha256": "cfdd9fce1c2dc677896d5e952896daa491272f35ed2f48e7bfe7290dea19872f"
+    },
+    "alternate/4c.svg": {
+      "png_sha256": "dad04991b2ed9f0884c94778cb76e10d4211448339b3369504183e6246420d49",
+      "svg_sha256": "f874163543df83eb5c580502d872b19cea4ea69c29c21b7bcb3576d5daaf5fb4"
+    },
+    "alternate/4d.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "448c7a1dbfed44e824044903a192526eabf6cb60b7de742c51090187525543ee"
+    },
+    "alternate/4e.svg": {
+      "png_sha256": "e218736599672fe48780f524c5ae669cb29544e4358406011fb55b6e30f67228",
+      "svg_sha256": "3965da2beefda60d777a5dae2386177b26a66b664ca5667970687b721a9d2314"
+    },
+    "alternate/4f.svg": {
+      "png_sha256": "11d0f010a5c3e72cb6304197592f07fbccf26485dbfe89c2fbea8fc09fe69283",
+      "svg_sha256": "827cc62965b599adeb8698d43022de0af37bbb683b92522b737f3ffb217c9d2e"
+    },
+    "alternate/50.svg": {
+      "png_sha256": "4cd110f0e9b8da76b904762c5d38c3ff0aeb36d5b6c356dd41fdf7fe23998b4a",
+      "svg_sha256": "9128214e4ba225733c64e63d10c711ed72c1306270d8c37de9414c2c5104b9dd"
+    },
+    "alternate/51.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "2c821c5c3050dff3fe862a84b0c58680e0990c064085cf42e7b36b335b5998f2"
+    },
+    "alternate/52.svg": {
+      "png_sha256": "d6911fc7694a5b25aa75c618642fad2c21a082a38cf8ee2ae1864ddf7290e89b",
+      "svg_sha256": "7ab0ae49bcf6f2790ef41fadf836df5f150abeef5dabcc53b5a417d00bac6b03"
+    },
+    "alternate/53.svg": {
+      "png_sha256": "da30002dcdc735e08b0731c93192e7c547a8f25ae485bf640bf16621f4144022",
+      "svg_sha256": "34e33aa5a8f1b738524bb0abcd19a8b43eead6b01a0daf5f825d40cd3730ca53"
+    },
+    "alternate/54.svg": {
+      "png_sha256": "77ec269c6488b2bf1dfccd9c746a8a5f1cc00dc46163941e4027db8af08a0810",
+      "svg_sha256": "3d6354c3dccc932d2a0f328784f3a95b4f38fe6234a8999623c682dddda3ef01"
+    },
+    "alternate/55.svg": {
+      "png_sha256": "9fdc87de23a2477c73cb07941455a9f5ddac2d842200bc24572aad5bd548f58b",
+      "svg_sha256": "3552940825ee509fe9b4871b255a3ad423d746afd283e4482b2e62081f17ff12"
+    },
+    "alternate/56.svg": {
+      "png_sha256": "9a1c537e62eb9c8f27fa1757001a4c1f42b51077e6aeeda046d2c41d998e04a6",
+      "svg_sha256": "d08614c40daa27d9495450b87c97e9414496bf8956a5e20b8dae6f7d6471fc5b"
+    },
+    "alternate/57.svg": {
+      "png_sha256": "4449d0a633806420cba4492628074024986f38043d37bc6ee22520abc79f5ca4",
+      "svg_sha256": "4119a00ac36c078b8961c199b8d6901daf1d4fa2a5ba76019b2e1bfe3adf3cdd"
+    },
+    "alternate/58.svg": {
+      "png_sha256": "22df9b0312e06430aac5e649f4796c8d17656f710c958ecb5b8e5001a4f83601",
+      "svg_sha256": "ead7aa7dcd33db09ef061b2968c825aacbebce51e457f69dcb1015cc76c0ba03"
+    },
+    "alternate/59.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "4c941658c33f80b1d1c901f7866b1612bac0d9072cb4b6142d1e72701945e4ac"
+    },
+    "alternate/5a.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "a33babbfa981aa0309dd2eb79a8441926288b99e121c3a7a6289300d95e536c3"
+    },
+    "alternate/5b.svg": {
+      "png_sha256": "8b146af35a08fa38786fa0b5dc06ce7fef1ade3d4a98ae38befd602398ec555a",
+      "svg_sha256": "91ac1bf198ee81aa66d26aacd1b3fec555ea807e66162d8e47af05d75256ee8c"
+    },
+    "alternate/5c.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "cc5944bc747078d6490495a050ecaf99a4988be1412dfa3ad7637bee8fe9fdd1"
+    },
+    "alternate/5d.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "e37d093a6dade0359a906c63d5c988b23844e5826be118490757295890805a4d"
+    },
+    "alternate/5e.svg": {
+      "png_sha256": "cc976df20d6d4f55f5f80f74236a0eca715b91f56db4ae86cb54755a8a468705",
+      "svg_sha256": "a7a803d106e05ac5094ef32f5c55b81b9840d859987f9fcf4a5ce9d7c39837ae"
+    },
+    "alternate/5f.svg": {
+      "png_sha256": "b989354dd7d623f68b80329f9c19c0db0e8953f2201dd2383e5f1f58053559de",
+      "svg_sha256": "3a65364417e2b69041bff98d93aacf00ab5a213bd734d15206f38f26f0998409"
+    },
+    "alternate/60.svg": {
+      "png_sha256": "c1ec33e65965af1230cc03ebfc19ac89f4d13817faa8d80547395a82d932a48e",
+      "svg_sha256": "59406d3d8cfebc53765b01774fb5f45440dbf08befa8f5617becb033043e105c"
+    },
+    "alternate/61.svg": {
+      "png_sha256": "0419f4f5fc4531bc01600d4a2b1361022f5f8329d9b926df4a4eae23acb18d11",
+      "svg_sha256": "13e5b3b7bed353061391406bb6754260768d6ea6ecc806bad96cfe256d361c5a"
+    },
+    "alternate/62.svg": {
+      "png_sha256": "910f3ded7146d5441796ad7f08ecff9f0e192206932cc9495893cad1c4d6c5e8",
+      "svg_sha256": "59cd2ccca6354c74b9a3ced60e8751bf2cdc9a4de8d47b195d69b0358f04bf55"
+    },
+    "alternate/63.svg": {
+      "png_sha256": "7e71f17293c17a1d6c1ab2ddad6bc76aed4c450e27fb16921dbb1e0bf1901ed1",
+      "svg_sha256": "9a6e938a5c9d74dd4fdfd49510d4127bc757ae5e2172f58b3ceeae62f0283f1b"
+    },
+    "alternate/64.svg": {
+      "png_sha256": "3564bdbe8a3835439c679ffa4aec1b34cf080a1ac8d2cbd1b8b0cb4db02bc89c",
+      "svg_sha256": "347f876d712fa74db6b61eec6790d7aa687b18573e9608840dcb523464e15e26"
+    },
+    "alternate/65.svg": {
+      "png_sha256": "dfebd0fd705464d9756e5a09007cc21adc37b2ad09b651bfbc5ff58cb206022c",
+      "svg_sha256": "91365f56b59022eec11857b5152f18f06da8cf4d24cd9a10a96fdd981ef0ac1d"
+    },
+    "alternate/66.svg": {
+      "png_sha256": "066813a84709111c6f48fa9741ec46ee1283be33e4035b5392ac10b812d00d79",
+      "svg_sha256": "0afc1ef70f598328f2d63cc28d3059b9fe4daefaba406123727862b05bbb793c"
+    },
+    "alternate/67.svg": {
+      "png_sha256": "8e4dc1e6a9b36ea3519a3cf9a4d0289c8e92a70d6a1a989f88a43b94ab6a7d4a",
+      "svg_sha256": "f1758adfe81664bed6ee6d00be6fe41058d68bd66e1f08387d486b67c4f73752"
+    },
+    "alternate/68.svg": {
+      "png_sha256": "9d0c0997fae87a600aa785cfaa2bc01b1fac8588036cefd3bf1118be915beb51",
+      "svg_sha256": "dc4a69362e5df5b9daca6fc020b026a483d4ca76952e52fe3d9b8e6a1e74a1f8"
+    },
+    "alternate/69.svg": {
+      "png_sha256": "3396370ac521c8337c8faff760e62aa5973f8dc80df691db30ea9410b0d2f045",
+      "svg_sha256": "31fe3cbc61f571c27126c27274789349939a5086d547a89e94d85d86924b71e3"
+    },
+    "alternate/6a.svg": {
+      "png_sha256": "70871590375ef9818f96177265e04e9f413c8a5dafe5774ba765035e143a206b",
+      "svg_sha256": "ffc4b19b3d658bf114c76ceb417657e60ab7acf9c31e41234e9604c6e007aa81"
+    },
+    "alternate/6b.svg": {
+      "png_sha256": "ac8a59e6d45dd9713342fedb84c9d0f19c5e0d6ddf2888958e56069f805ea76f",
+      "svg_sha256": "f0d83174ba7d36d827547769a1244f3f5e83a4e3ab677a39916021ce032a7b34"
+    },
+    "alternate/6c.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "bab69d4ad7b471c1486cc34fcdede47eb8ead02af21604eb5df96d23d0ce3348"
+    },
+    "alternate/6d.svg": {
+      "png_sha256": "76cef772206a8a59d8a786fa0409bb8979c486eee6b19ab033daba0fc610e9d3",
+      "svg_sha256": "a1565da2822c3382e6ff6a65feeae38f2495da5cb3bc7ed269b0c3e5527d9c44"
+    },
+    "alternate/6e.svg": {
+      "png_sha256": "d4a09913cd417410e78881b7191e369730ef23be1c258a1bc006a118d89e4f7f",
+      "svg_sha256": "d6cd34f01732de62b3511145372bcec3b8e8a72c16d505d42d8f3c1f15a32c40"
+    },
+    "alternate/6f.svg": {
+      "png_sha256": "1dee13ede6dde946a87596b57f8ad1c6f25f2ea7189201b99598a093050497a2",
+      "svg_sha256": "020a53a4549abaea66b28a324e19944a20a35f6ece8a32fa2418f7f1056472ef"
+    },
+    "alternate/70.svg": {
+      "png_sha256": "e29089670b719568a30bb3820afe8097161d127271134b932187f8f921f91439",
+      "svg_sha256": "b67c14cbd36388beabeda7b2b9cee8d0783216de8bd13bd51163bde48a0c65b7"
+    },
+    "alternate/71.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "a35461cbe9593990c5efcdd41599d83734d4a5a5621bf3c1b633e3fb20cf10e0"
+    },
+    "alternate/72.svg": {
+      "png_sha256": "18e2b645f7d625720a1b051979bcb4169ad4a140f067f3cac013c86f4728821e",
+      "svg_sha256": "e9205633f83f031c14f5fcaa665c0692459fa07f0b3606088b27e64d82996ba6"
+    },
+    "alternate/73.svg": {
+      "png_sha256": "2d2ab5d02549afda6784433dbd1d4be1eaa8d11f90a783c6842b88ee83446c1f",
+      "svg_sha256": "f455ba7d755678b61260f319840a38a14a966bf4706d914c87b6d0ede45cd3ce"
+    },
+    "alternate/74.svg": {
+      "png_sha256": "1263e21f2c808d504d13ddb2ff790f4aa3af610edd3ab529ee1c253e96d72ad3",
+      "svg_sha256": "7fb976ad7d0089e8d4e866871aef7232c4a4609bda79ac592e8de05c1f59ad09"
+    },
+    "alternate/75.svg": {
+      "png_sha256": "60794c7e30b815048d088bbd6fdfb8ae6e6d0803502d4def3c2254e58212e5ab",
+      "svg_sha256": "96324028ccd1a8f45e9c05a82f80f302e3ae250509d29536f261fdb91927fc2b"
+    },
+    "alternate/76.svg": {
+      "png_sha256": "0d9717f22cdbb405e7f18c1e38df917984fbcdea5646b7878b3cba0e89270a49",
+      "svg_sha256": "6ee35f4238bec0ef0fe77da98dcbaa4210c508e32b60d0bf9879dc5e5b8d17c7"
+    },
+    "alternate/77.svg": {
+      "png_sha256": "94f7d8d3c73ba77fe5f80f9ae98037e8a1232af18a39518c916a316feccc39fa",
+      "svg_sha256": "bcf5fd1ac84d6091843db8df69906015788bb3fd240193428c66044c53628647"
+    },
+    "alternate/78.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "0db4217f71ce6131522aceea34c34ca99885873cb3f5ec3a3ca0f58792ad37ee"
+    },
+    "alternate/79.svg": {
+      "png_sha256": "a11a5df952b453427685ee93b85c97b36b0ad19e7f8d715f5e82d74a67f535b2",
+      "svg_sha256": "10277d04413ab2577134281d12e47233132d977f7ab9bbf0f1358479f3a5a76d"
+    },
+    "alternate/7a.svg": {
+      "png_sha256": "b637a083597795a37d49ffcf01bf274562fe3b65181aa65af8f54ddb60e23712",
+      "svg_sha256": "ab45bb7dbb36e9cfc0a42cff13e8601dd59294e67f5c8c644643afdcdaa3c95f"
+    },
+    "alternate/7b.svg": {
+      "png_sha256": "aa029003f392ea31b13bb99f35e73908cb47d88908e290fddbfe3becd67766f5",
+      "svg_sha256": "b64f174263b06edd05956d678e4355b81bc336d0df9294dc8bbdc02a66b42d7b"
+    },
+    "alternate/7c.svg": {
+      "png_sha256": "95b43f58c7fe76fea24913dad462f67fad70e9a042386656d734b660cee4eeda",
+      "svg_sha256": "3b4bb525d8d04f052e881e192249256b3092f144c0810bfe010c4336e6ffc4f1"
+    },
+    "alternate/7d.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "da258f218d22d21f36b234d81f0f1065bd045423aefa6fff49a81adedaf25f96"
+    },
+    "alternate/7e.svg": {
+      "png_sha256": "e731a28873f34ad8cee18d220c56a0fd32a4de02cc1a29f4aa60d4150ab0902d",
+      "svg_sha256": "fe7595d7b3a2d239f099befee3fbc10460f5d8c11b203f90a3d3838ed547dcd0"
+    },
+    "primary/21.svg": {
+      "png_sha256": "e6db14e0dda8f5f9eddabec9a85152c176e4f832c33f1adade12f7baf2ac2505",
+      "svg_sha256": "0380834257889fbbfa85fb9d950cd0021a06dcf9b1d01b6bf383f16118cfbaa3"
+    },
+    "primary/22.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "baf2ee92b29959b3b0f3b496b95d46fbfc5c99e987e4adaedc2e3bad53ec783d"
+    },
+    "primary/23.svg": {
+      "png_sha256": "1dfebad7a2ce7be6d885de04ee7f8ae2157806750dfb1b302d6762870115c552",
+      "svg_sha256": "6a86a8a41ef71a3e22fd5631c05df84f75ec980ac7f501072e6fb1bfde9118ec"
+    },
+    "primary/24.svg": {
+      "png_sha256": "1612f3956eb88d28b3cfd4942f5bc2d9afc435de744f70b890f67ab62694fb6c",
+      "svg_sha256": "93e60b9b4da1c06ff949cf93abaa3ad4af73c125d4fe57931d5f11b82597ca01"
+    },
+    "primary/25.svg": {
+      "png_sha256": "2cadd65b1c07859ad2ec3c40c5ba3d86d8ae6ef9801c98e6f7a4222b90402376",
+      "svg_sha256": "18f359eb15d8bdb8f30ea77cbe3fe30f3fbbfd6312f7030da03e011bbc85d464"
+    },
+    "primary/26.svg": {
+      "png_sha256": "4dcccad100a48967ead55bfa115edf099fccb9f3a9adfd37eae7ebbe6eeebe48",
+      "svg_sha256": "dde2fe2b8823ece47097ac7523008876163743acdbb8f1d2b8978578e1e48df9"
+    },
+    "primary/27.svg": {
+      "png_sha256": "cc976df20d6d4f55f5f80f74236a0eca715b91f56db4ae86cb54755a8a468705",
+      "svg_sha256": "5551574245814765ecdf89116ecfb19a20a6e853623a4152a5a2fa6f25aaa532"
+    },
+    "primary/28.svg": {
+      "png_sha256": "198dd57bced764f80ec106ded2ca48852a158e54030b2ee2be03d9a7e4be7165",
+      "svg_sha256": "d2769b9475a779c0cef86e5a58f5c3925b7608c4c0c8fd4ba412af91ed45759b"
+    },
+    "primary/29.svg": {
+      "png_sha256": "4e120696d98ecaa5e5c6a9a5a7050e1b1f340a0a3bedf8d5075045210a389eeb",
+      "svg_sha256": "f9f790eac57b78aff8b468e6c6d2bff520d87e5302788af14e321d7c50e65eaf"
+    },
+    "primary/2a.svg": {
+      "png_sha256": "aeb377e31e53dd0bd70cbb8d67d80f9962277ffc908484810ec885e03868ea31",
+      "svg_sha256": "77fba5192b3da1047d054912d82bfb8720eee7b39e448cd1ec862f7d24ff441c"
+    },
+    "primary/2b.svg": {
+      "png_sha256": "6a871afdfbfc27f3255a62cb2f6c3570a6afabf11793a7e72a638ce5fb54891f",
+      "svg_sha256": "f3fdaaebc826dd8fbe941914af8a1250b5802b72834eef3fc45e76e4252859d8"
+    },
+    "primary/2c.svg": {
+      "png_sha256": "302676ed5ab17ff601a4db9d98a94530ff87d72bd8c345e5abd958a63c9cdd22",
+      "svg_sha256": "c6e1ab736de2b6e5d1837fea7b94a3378f36cab944eb8c241fe69fcfe1a4c603"
+    },
+    "primary/2d.svg": {
+      "png_sha256": "ddb99ea3d921439c6c7b52927b0e80f9fd0b4e772f8fc1a94d747c02929f7b42",
+      "svg_sha256": "60be7e6c0043d65fe623bc8f3421d7e0fc9aacdc44cd1eec692860c6164cd8fc"
+    },
+    "primary/2e.svg": {
+      "png_sha256": "b42baa7219ae4cdc76032edb515aadbbeee33669aedebb78c50663669c0789ed",
+      "svg_sha256": "9883c4db78af14176f69911b57ffa199b772c0f6938947843ab52984efeafcd3"
+    },
+    "primary/2f.svg": {
+      "png_sha256": "9430474f91bc03518606235171ed24fff9289517a4e186cc308f487f9b13b435",
+      "svg_sha256": "63e16f33052be506866aa89f0475e307b81b6d4d773920bba43131b70b780d75"
+    },
+    "primary/30.svg": {
+      "png_sha256": "da9e377a1b9e21b40c3aa8a1be65178d3a8ca0e282c7e4048200414d7da87c44",
+      "svg_sha256": "fb3e82b8fdfd5e8b7e6420915c400fdfda7b7930fce3cdf99bdfac5adc744e6f"
+    },
+    "primary/31.svg": {
+      "png_sha256": "92b4e6f14b6d68bc3a7e05c70da7ce37de7b8acdefc1f91168395826c6f0313d",
+      "svg_sha256": "6922a42e343ee18cd9b56d6dc9a021f6edabade6e3dd8a21a470a1621687d804"
+    },
+    "primary/32.svg": {
+      "png_sha256": "6aaf71936102743767cf0c2795a591424b878fe679dc7879051f6e1de0f76ed9",
+      "svg_sha256": "be49288bd120cf02261d65488d35c549a38cdd5eee2af3c208bbf9a3a32db1b3"
+    },
+    "primary/33.svg": {
+      "png_sha256": "791e8653c03e7ba7d4d35a8f8027b6ac8d6ac4471cc3e001cef7b72407791610",
+      "svg_sha256": "3eed6bb040f5b1b878f5e979d4daa1cc91c384abde124b65189291ad39f48e60"
+    },
+    "primary/34.svg": {
+      "png_sha256": "84d1a3a7a20d11824b7b806865e4947824186e86e0a8d0e47aae837863256ece",
+      "svg_sha256": "71e1862bea3da9ef6ee7c3d157d42bdf8150f0f211a297b405c6c2299d82694a"
+    },
+    "primary/35.svg": {
+      "png_sha256": "78d94e9ab7600fa3b101e9c49f037f6b88388a6fe07e0d5f094c104809289ff6",
+      "svg_sha256": "33289ad339a87a06790356b0762f7663d62fc257f3639f9f616a722f741517ee"
+    },
+    "primary/36.svg": {
+      "png_sha256": "78f427ea423e174fd8d80e70976e675c788741776d813ed04e4f69eb4f5d08f1",
+      "svg_sha256": "e1c96dbc71904c9884bdfb81f7d45ccb9e18870811b29b278f397b5cb2b05f12"
+    },
+    "primary/37.svg": {
+      "png_sha256": "35fa641f965e0475ba4fba1ae9100dfd491ebd6233b3456aa8a77c9002063923",
+      "svg_sha256": "8b43910609c556429621176504e76099af7b094d5b299110242e5a7540d3b91d"
+    },
+    "primary/38.svg": {
+      "png_sha256": "d8f79eb03f57e7f350adfe9a5151d3e2071a624709fea927e867f638e607e3df",
+      "svg_sha256": "f96928ba9062e363b69498f09db0d0566486fce06f66f9059dfcc5dc9ad4354d"
+    },
+    "primary/39.svg": {
+      "png_sha256": "0a2430c6ac1eecbfddb7279701185142b6f6eebd87e86162438a075c7674e5ea",
+      "svg_sha256": "d6b5c0275675d0a7d02b13d2e47e37b72564c98dde9dd80e6fdea618c2cc5767"
+    },
+    "primary/3a.svg": {
+      "png_sha256": "c7ed4841510d5c804aca8eea50e27ea73029f41fd74b30c8360c10d1977b522d",
+      "svg_sha256": "5a4cd90413b30e531f7f2622963542faaa12c5d2f884a41ad943ee415654f452"
+    },
+    "primary/3b.svg": {
+      "png_sha256": "042bd45db25e729a2a0d8daec293ef05e9164795c59e4445d8464837a57389ea",
+      "svg_sha256": "424b6e9115316c5ef4ba4bc2e78ad39ce8ccab1e10a107e4db770814aabe0998"
+    },
+    "primary/3c.svg": {
+      "png_sha256": "8b6296e351a24278759b861b7b2895fb627c2613e238f8d62f8e3c4ea2361844",
+      "svg_sha256": "cd5e8b79fdffcf997689479edfd2c470dfa09350a6d2195e6544fbcd5c635d1c"
+    },
+    "primary/3d.svg": {
+      "png_sha256": "e5f78dcf3074cf039579e983290b99b02dc7cbc9990b95baab744d9ee598993b",
+      "svg_sha256": "2c36b4f41606bf9b8577a4e55a1bb80f579405fb5398bb83ed7fd7b802eb82ba"
+    },
+    "primary/3e.svg": {
+      "png_sha256": "1cfbc8f78b8f29c74fa8e577c30859976cc954becfbc098d361f7d0fcecd6bcd",
+      "svg_sha256": "053af75bca61716d36e574bc40c055c1774c9ab1c4a0815650290742a1c6fbc1"
+    },
+    "primary/3f.svg": {
+      "png_sha256": "576fcd5ca757eff052fcfd29599b5f8602ddfea8f7c8b8024e7acd2b833b5c26",
+      "svg_sha256": "4d980f7ec9af26e8ac86f368ec0fecd49356381e72737039511b96b5e312fb63"
+    },
+    "primary/40.svg": {
+      "png_sha256": "770cd9b8e23cfb260d9dc55c45c73c5a31f9e4a5fb832dfe8c4bdae557bae6e0",
+      "svg_sha256": "2384b9ee82399df7d47324d2192b3aea141228a234c5875f5c3831f71405e05c"
+    },
+    "primary/41.svg": {
+      "png_sha256": "4d5725af8f7272c54f70980b312a76de35c71cf21efafde53b820d1d77450900",
+      "svg_sha256": "74286a884d45bc18fc3bfae0d92ed3c1b603afee06320ca96c07e5aa7ce1c5c5"
+    },
+    "primary/42.svg": {
+      "png_sha256": "05956f479c1782166f64793d002412870b15bc278a652a6891f4432509b8ff86",
+      "svg_sha256": "4a5adeb17d85e09e49636d3b42444e93dd93940141120ca473f03d5b7d6c6fff"
+    },
+    "primary/43.svg": {
+      "png_sha256": "a6cfaf15f2e9b82451fe8e8e10a737f3d718b1c083867d5f08c1b6883e8492f5",
+      "svg_sha256": "90052c7f71dc409ce9e954a46d08af44e3a5b1e522833444fdea8b2f65128a27"
+    },
+    "primary/44.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "78ccb53bdd02bf09f478ef07b1ad5c024f48ff4175de2456181a8da88d5b9995"
+    },
+    "primary/45.svg": {
+      "png_sha256": "20652d446d94292b57a8c43a02b2157d422d94ab2b75e247b0033aa731b76b0a",
+      "svg_sha256": "1ef256b77f71b61d2367e55bd8536f73d97f86f2bf9c6f4d197dd6ca7fb07a2d"
+    },
+    "primary/46.svg": {
+      "png_sha256": "01899a67f7b48a4dad74a5a236630000900590c7f117d011f2f038f7f845b8ca",
+      "svg_sha256": "19e4167a289dd15fed690988589b1f53a509f992a44a99e3ad03ae2baa09853d"
+    },
+    "primary/47.svg": {
+      "png_sha256": "68025d58f3711100d3f7e48ae7e67082312b7b99385fc4cf566fdf296f8598a5",
+      "svg_sha256": "185a15a613752e225e666da4836cb83718dc7a04d41c7899514c4900e16e6e47"
+    },
+    "primary/48.svg": {
+      "png_sha256": "d4b25cfc755f3e82e14dbd7b38c794eed2e6b9849262f2f9c52c3bfca0788e97",
+      "svg_sha256": "6852c953162e143fb37af5563180c6d80cab8db4a20ff4551b16d26c7c15c132"
+    },
+    "primary/49.svg": {
+      "png_sha256": "064460f31b07df4b30d77b832c5159c0a015bd499c2c658a5ecda7aedbd84506",
+      "svg_sha256": "bb1fd2eca498ab466da5747cc90134853664a782d201bf0eb4173e33f66ca54f"
+    },
+    "primary/4a.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "168366437b8431c4a60e23bfb8ba015eafb5f2270c8cc62719747e831730bb0b"
+    },
+    "primary/4b.svg": {
+      "png_sha256": "362c63998151bdb17baf79c4c0a5f2dbd19f1dfb0c1b7302ec9c8a3aae4e6bc5",
+      "svg_sha256": "5b8f3a50177452e0fee43c1c26387979916f155d29c4b9cae8292a7ed963f5e3"
+    },
+    "primary/4c.svg": {
+      "png_sha256": "502b6a31a941470d887482b8be83401e93a8cc609259f94798fa09c406c72380",
+      "svg_sha256": "0f9f47bd58e0b1352fbc5b94484ff50887268ced4a9b164ba15eacfdb764ef49"
+    },
+    "primary/4d.svg": {
+      "png_sha256": "e647875f37b96ad870e2e2f0bb2a6cf8c7157ba654cc80e383f8119e1575a5f1",
+      "svg_sha256": "26db5b443e316ac07ec42bdf8c1410bf856f19db516e4b69d1232700edb3b283"
+    },
+    "primary/4e.svg": {
+      "png_sha256": "da9f975c621cd1d53242144bb52582888954be6b5d73ec5bf288214c3a274d44",
+      "svg_sha256": "210982f9d7ab9a94de0f27ef7da2633b05f6bedecabd4ae62010b8e69ea6311d"
+    },
+    "primary/4f.svg": {
+      "png_sha256": "817599297359828d7dcc009eea7b7aa6d724aab77d652fe3d4c104d9def6544e",
+      "svg_sha256": "3abd90bddee45fad60236d712247ac4ca61fbef4d4b8ed7557371b3702404b92"
+    },
+    "primary/50.svg": {
+      "png_sha256": "6346126124ee6b724db3462d8321df5217f33ff4c6a0afd3fa62c31e2373b3a4",
+      "svg_sha256": "d658efac318b82fbc333ebdaba8b2b4e4956d44276a44aeb7a691314ab52abe9"
+    },
+    "primary/51.svg": {
+      "png_sha256": "2c24ac2fe4d9e335901c088b1e942ed2cd60dc926060ed8c4b4ef37965c3aeb0",
+      "svg_sha256": "9a8e7827f045ade7f9459f22304816150f84b40333c029c66acafc5ec2a0b5ab"
+    },
+    "primary/52.svg": {
+      "png_sha256": "ee2d6e8810075179838e20c667194a773f66ebfb8b94ddca413cda22574cc7d2",
+      "svg_sha256": "91ce7e1334d8878108675a39e5aeea4a9b44eb5ab88905ed48c072777fac3570"
+    },
+    "primary/53.svg": {
+      "png_sha256": "11d0f010a5c3e72cb6304197592f07fbccf26485dbfe89c2fbea8fc09fe69283",
+      "svg_sha256": "094ccff4630fd7d9a34cee4a0a2b479e2c842dfdd07663261cc441dde71ec379"
+    },
+    "primary/54.svg": {
+      "png_sha256": "f30d3d48c9b1def38960f30aa2e64731ce6cf5ec79c97c9059412d540cacbb22",
+      "svg_sha256": "88cfc099c56fc032567339659470cdad8d8b4841777cdcdcda51e51285cf32e5"
+    },
+    "primary/55.svg": {
+      "png_sha256": "f0df871984d334e8c092fbda70777007ae05f9a483a3fb289ee51e7429da7cbb",
+      "svg_sha256": "680ef90c90bbbae92c708fc1cc443c5ef7939ee36f816967c685fcb068fc7770"
+    },
+    "primary/56.svg": {
+      "png_sha256": "8e2aea107ba1b9b11a6808916059a2a9fd6be98768038fb2c1ddeb13f356c0bf",
+      "svg_sha256": "5f23e15a926ae716b3673019f652fb79e535d025f611341661972ed9dc26cbc0"
+    },
+    "primary/57.svg": {
+      "png_sha256": "b6138893074c40fc34232a5b8d734c92767819468001df670529146bb084f71b",
+      "svg_sha256": "ee34673c5ac0e68050d5262867b43481f17481bad30458a01a5dce225d4234a1"
+    },
+    "primary/58.svg": {
+      "png_sha256": "e260bfcc5001ff292540a5b29ea9cf9d11a848a9a43ee7bebff2d1e6a2e08f34",
+      "svg_sha256": "76a26407bfa8fc23cf61cfbb636fcd06b76c5f34388565b3ccbb818174147807"
+    },
+    "primary/59.svg": {
+      "png_sha256": "edb319224626b4c77757175e76d7dc374b1e3ac828ba52be6b82502a7c9a3058",
+      "svg_sha256": "32c4799f674fa682c22460972e21fc492dd60a0303ae51ae49d63a4039381596"
+    },
+    "primary/5a.svg": {
+      "png_sha256": "e66c8a58691da6e9a73ff1c877869137a87b0b740bfe5f363af4052ab6728a13",
+      "svg_sha256": "614fd8b607a94611261df26e9b7a5a7c4e6377a9df5458135abb871c0265c851"
+    },
+    "primary/5b.svg": {
+      "png_sha256": "83b6de62fa062e26bf8ffc3aac034fb6965451885a3da0bf5da657a9d8457189",
+      "svg_sha256": "d75470c2b10b6938d5028924ef6f9e15029c9337ad1b9fcc456a9d59c3042baa"
+    },
+    "primary/5c.svg": {
+      "png_sha256": "b22873691e2fd6613b8a2f0ed75b5d485f3144ca67cd920e3132e4abbd297a08",
+      "svg_sha256": "1830cc7c5a128fdb629612aaa6f38b87577d4e1d6d5e91026f2cbe2b63cfa490"
+    },
+    "primary/5d.svg": {
+      "png_sha256": "902903cbc2c77aaa41c03e0e420a8719c2d581a2d9ec5e4171c7d534eebdb02b",
+      "svg_sha256": "55d69cb4480d99ccd21b83c1135dccb57d63a61de6200e2d7755d675ddd566ee"
+    },
+    "primary/5e.svg": {
+      "png_sha256": "cc976df20d6d4f55f5f80f74236a0eca715b91f56db4ae86cb54755a8a468705",
+      "svg_sha256": "41e0db0ce29cbe8fec4240abcd6d9f7d48b9b2c01b204a50df6ba66a0623ad61"
+    },
+    "primary/5f.svg": {
+      "png_sha256": "16b870cc160abaf74420c405c58cdbc24f0656e58e6eee8e37a72c2f95fe7cef",
+      "svg_sha256": "2c29a445283b7174250bde98aa47e095e4c23930efb0e751743e40794f67b5a2"
+    },
+    "primary/60.svg": {
+      "png_sha256": "52e4c11ba19fe9f7202804394426e6ea267ebcafe8d9c98609b665ebb5368a31",
+      "svg_sha256": "5a7fe083f329e3807834cba9fab36972cd83cbb0b7b2465f8c56bb50bcf5f92b"
+    },
+    "primary/61.svg": {
+      "png_sha256": "0ec885b7559cb7babd01261919a27a8e353cdc35ce75b85ced0934a84f28264f",
+      "svg_sha256": "6d45a7aa874fd20cbd0075ab36bab36630e220e1166d56987a090e8561ce9188"
+    },
+    "primary/62.svg": {
+      "png_sha256": "b1bce9be434ade6d86b4f1d84441ed0dee3605df9dbd2eb82779b75f9ad31803",
+      "svg_sha256": "fdfe95dbf49c652405ce8eb98f612b3b1921a3a1ed6745baeb9fe60efac27d5f"
+    },
+    "primary/63.svg": {
+      "png_sha256": "9c9a98adbf65b8f7f7f27f11680ea3fae18fd6fa1f7933633183416c292f5bc9",
+      "svg_sha256": "84523a6eb09ee4fb8a739ae175f2204b8f7057ff020d0bca167a1fb513e50fd4"
+    },
+    "primary/64.svg": {
+      "png_sha256": "49160416e0bc1285c6e09bdd7f82b6d4dbc82d3d2a9207d6789fb4f7483425ae",
+      "svg_sha256": "d9fb878a342dd3fb9b655e8f89dc8b01b5695b6bb7286eb76da782277111721d"
+    },
+    "primary/65.svg": {
+      "png_sha256": "b27e78ea9fe26ccd2c82ccbb6c064ae8292470de5eefc9ac2c12b647b3a8588c",
+      "svg_sha256": "d852590f3b1701daa509dd54ed4f3f3f78d1455a3cf479f6228388aa250b8601"
+    },
+    "primary/66.svg": {
+      "png_sha256": "94ecbf3862077a299db43504e94504c9877b2e783b103df1806460619842798b",
+      "svg_sha256": "7a533cfe5dba12775c70aa633587d21ba4af6e5df4c422a4941e99a0786b6ecc"
+    },
+    "primary/67.svg": {
+      "png_sha256": "844939ff122283c8523a42b81c3b5fc42e0f1170cf0c810dbd510b9ad6325e9f",
+      "svg_sha256": "60ed307cd83b09a3e4b818dccfd2f5c99eac940a46f163a0eefc6d6d57c30bf2"
+    },
+    "primary/68.svg": {
+      "png_sha256": "f2e99d84edf7921a5e1a22a2dbcd41e2b4378e9302f80fbce90fb535eacddc03",
+      "svg_sha256": "76148691e18b28cf86a4c2c3b0eb834412d364f2696be9f0a977955421c5c26f"
+    },
+    "primary/69.svg": {
+      "png_sha256": "33195631511277ec364a4ef9c62a89821574a910099429c61f74197576617e1e",
+      "svg_sha256": "0c277dbb555b6552ed97f0cabb1c0a7efa3847d50159b4516d68f775c52b818c"
+    },
+    "primary/6a.svg": {
+      "png_sha256": "8d00fd0e4f4d616e54ba30e1835e5ed67afbc3fb381e97253b22f39f0f182d82",
+      "svg_sha256": "ef6c7f01bc5dac77e6340d81bdd42e3ce6fa9d524ae9251bd93cd187f02226f6"
+    },
+    "primary/6b.svg": {
+      "png_sha256": "c462cdfad74e20b273820c8495f32fbb6f8d474ed5540c2641b499531fede08c",
+      "svg_sha256": "6919b409af211323854c592ca90386091687f745f5767ed6fe9099d60fbf03a1"
+    },
+    "primary/6c.svg": {
+      "png_sha256": "7a7f6a3ea50b16df1534cee554ce9cd447e2f5fe66530b4bdcecc149e8642f5c",
+      "svg_sha256": "7f02eacda4494a98e45a1619e2823cbf897577bd6b6510663a5c4dfbb812b39c"
+    },
+    "primary/6d.svg": {
+      "png_sha256": "a8016861fef1d61d175f987c913ba4db8ffe2bb932994a1a2c4f7f8cae199bd3",
+      "svg_sha256": "d5ab32092601db14bd42234261ecaeece74a585da7ac9de7628d337ac8f6ed4a"
+    },
+    "primary/6e.svg": {
+      "png_sha256": "6d1e98d81319252e29925be3c3dd4639b0301c6786527a33c00c24914f68ad76",
+      "svg_sha256": "0545085c993fd84f60b65a38ff5b910b3e2813d60857fe6092c21f009947b6e2"
+    },
+    "primary/6f.svg": {
+      "png_sha256": "8a9017ab3e177c5d3b97b7d1ba8ac85d5d246edaebce3b398911c354416fee21",
+      "svg_sha256": "e4af9b88728ec7f7744b227bc81af0a4f947664d58f0a10f1dd8d6d2761696ee"
+    },
+    "primary/70.svg": {
+      "png_sha256": "b181ceb86b28e0769b627e253b3d6206d8526db80257cdfd793c8f1b57d584f4",
+      "svg_sha256": "64ae044ced9b92b6756882e18e8ccd8a82820ddc427d8974c643540ee594badb"
+    },
+    "primary/71.svg": {
+      "png_sha256": "fa27cbbfb1de42ffbb87572bc35df1aaadc44174ffb9804db8d8babefe1e33f1",
+      "svg_sha256": "31cd44b319478910b60b1bc8db9b0354e97e9ef0d83adc7b2d732b82ff369ba9"
+    },
+    "primary/72.svg": {
+      "png_sha256": "d074705273c16786ef4c3de686f54c9d2e971d119514d61733efa3b5ff642ffd",
+      "svg_sha256": "1c6b2848259fe75937afd6f354be0ee346778af3097f0da33949fbf3ca7dbcef"
+    },
+    "primary/73.svg": {
+      "png_sha256": "f721356e8995c873f3c4eb2af774bab32992050317aa26c4b1234e615d5a4b4e",
+      "svg_sha256": "ee55782e85d4a899b1cf6fe71f8bb223733b85f94ee353afc22b569fae860140"
+    },
+    "primary/74.svg": {
+      "png_sha256": "d3828f294a94e491d420131c95faef6e5be5c83aa096418417bf274b06638205",
+      "svg_sha256": "b31f96a45bc8d89c10e0534531f914863cbfd3d595e4507acd7bcc021925e6f4"
+    },
+    "primary/75.svg": {
+      "png_sha256": "200b6e190f9a485f63de40db41213594ddbf975daea1bbf097a917187a39b3d3",
+      "svg_sha256": "6ed97256eb66fc188c0b279feb645d7f0d846b2c11dd0e3b309f6d6e5e125cc6"
+    },
+    "primary/76.svg": {
+      "png_sha256": "0d9717f22cdbb405e7f18c1e38df917984fbcdea5646b7878b3cba0e89270a49",
+      "svg_sha256": "b4c85085120b653c61cfc9ab46efa9ae6ba6e8a5895fc7aae39806c23dce3d46"
+    },
+    "primary/77.svg": {
+      "png_sha256": "2b644573bdbf86b4aa0d3b833fa6b870086c57083e4f9b5b150bb60f2b90d63c",
+      "svg_sha256": "f557f3c6871ee880ce0c762689f55c5d8d756262a0d99a4a250673c63a82f388"
+    },
+    "primary/78.svg": {
+      "png_sha256": "fa229b4898a7e8d91a91541685f5eab1007741fe01aef958bd6f684501ba43eb",
+      "svg_sha256": "3e7316713395b8e2cbf3acd79714a7cee32a972f9fc1390d36552f4ab7e5b6c9"
+    },
+    "primary/79.svg": {
+      "png_sha256": "f569df10b73ae02befe05ac42afa5420bd419439321bc3ffbfdeba9cc8e32ecc",
+      "svg_sha256": "0eb7686343af2e6dede60bbba6aeeafa6365fd2d4a47e60d4f983c0e0655038d"
+    },
+    "primary/7a.svg": {
+      "png_sha256": "b637a083597795a37d49ffcf01bf274562fe3b65181aa65af8f54ddb60e23712",
+      "svg_sha256": "723b8a2f4b4b88e721f97e92ea229ebe8e8536424e5732a34d90fe80149c319c"
+    },
+    "primary/7b.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "4b182d1bc0092833ab3f8b6b1225965dd681716eaa4dfcffcec7460ab570c5e6"
+    },
+    "primary/7c.svg": {
+      "png_sha256": "95b43f58c7fe76fea24913dad462f67fad70e9a042386656d734b660cee4eeda",
+      "svg_sha256": "999675ac3fdd7a7e65a8adf33f6e747829827493a0f969f5ec9b8154f1789110"
+    },
+    "primary/7d.svg": {
+      "png_sha256": "2c64537dbba4e999457a8277d2f9ed5cb27a1bd386b7c1cc65d1a757007af711",
+      "svg_sha256": "cd02e71a233ddbbae470de77c05183b2e16047751675b414176306ed623b443c"
+    },
+    "primary/7e.svg": {
+      "png_sha256": "e731a28873f34ad8cee18d220c56a0fd32a4de02cc1a29f4aa60d4150ab0902d",
+      "svg_sha256": "bd71156b2c461e927d27a49952d08cacdcbc02924fbede3b56efccd27b370334"
+    }
+  }
+}

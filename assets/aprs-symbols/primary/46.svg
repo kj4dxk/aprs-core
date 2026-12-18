@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary F (0x46)</title>
+  <circle cx="4.2" cy="11.5" r="3.6" fill="#111"/>
+  <circle cx="4.2" cy="11.5" r="1.65" fill="#ffeb00"/>
+  <circle cx="13.55" cy="13" r="2.25" fill="#111"/>
+  <circle cx="13.55" cy="13" r="1" fill="#ffeb00"/>
+  <path fill="#008900" d="M5.8 5.5h1.8V2.3H2.2V1.4h6.5v6.3h5.75l1.15 2.5v1H7.7Z"/>
+  <path d="M11.6 7.5V4.8" fill="none" stroke="#008900" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

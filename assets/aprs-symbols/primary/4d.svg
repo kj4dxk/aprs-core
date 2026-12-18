@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary M (0x4D)</title>
+  <defs>
+  <clipPath id="fruit">
+  <path fill="#111" d="M9 4.3C6 2.5 2.6 4.2 2.6 8.1c0 3.3 2.7 6.55 4.65 6.55.7 0 .95-.46 1.75-.46s1.05.46 1.75.46c1.9 0 3.8-2.9 4.25-4.6C12.3 9 12 6.75 14 5.5c-1-1.8-3.5-2.1-5-1.2Z"/>
+  </clipPath>
+  </defs>
+  <g clip-path="url(#fruit)">
+  <rect x="1" y="3.5" width="15" height="1.96" rx="0" fill="#1fc500"/>
+  <rect x="1" y="5.45" width="15" height="1.96" rx="0" fill="#a6d900"/>
+  <rect x="1" y="7.4" width="15" height="1.96" rx="0" fill="#f3e000"/>
+  <rect x="1" y="9.35" width="15" height="1.96" rx="0" fill="#ff8500"/>
+  <rect x="1" y="11.3" width="15" height="1.96" rx="0" fill="#e60034"/>
+  <rect x="1" y="13.25" width="15" height="1.96" rx="0" fill="#551fb2"/>
+  </g>
+  <path fill="#1fc500" d="M8.8 3.7C8.8 2 10.35.7 12 .65c-.2 1.65-1.35 3-3.2 3.05Z"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary n (0x6E)</title>
+  <circle cx="8.5" cy="8.5" r="7.4" fill="#111"/>
+  <circle cx="8.5" cy="8.5" r="6.25" fill="#bbb"/>
+  <circle cx="8.5" cy="8.5" r="4.25" fill="#536272"/>
+  <circle cx="8.5" cy="8.5" r="2.1" fill="#0000ce"/>
+  <path d="M8.5 3.3v1m0 8.4v1m-5.2-5.2h1m8.4 0h1" fill="none" stroke="#ddd" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

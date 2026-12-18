@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary O (0x4F)</title>
+  <circle cx="8.5" cy="6.9" r="5.3" fill="#e00000"/>
+  <path fill="#ffeb00" d="M3.65 4.6Q8.5 7 13.35 4.6v1.8q-4.85 2.4-9.7 0Z"/>
+  <path fill="#009cf0" d="M3.3 7.2q5.2 2.4 10.4 0a5.2 5.2 0 0 1-10.4 0Z"/>
+  <path d="M6.2 11.6 7.6 14m3.2-2.4L9.4 14" fill="none" stroke="#7c522e" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="7" y="13.8" width="3" height="2" rx="0.3" fill="#7c522e"/>
+</svg>

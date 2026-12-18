@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate o (0x6F)</title>
+  <circle cx="8.5" cy="8.5" r="7.25" fill="#cd0000"/>
+  <circle cx="8.5" cy="8.5" r="5.4" fill="#ff5d00"/>
+  <circle cx="8.5" cy="8.5" r="3.6" fill="#fff"/>
+  <circle cx="8.5" cy="8.5" r="2.35" fill="#ffeb00"/>
+  <circle cx="8.5" cy="8.5" r="1.15" fill="#ee5c00"/>
+</svg>

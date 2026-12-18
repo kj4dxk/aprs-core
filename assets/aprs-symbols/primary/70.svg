@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary p (0x70)</title>
+  <path d="M2.15 5.5 3.3 4.1l1.65.38.95 2.6h5.8c1.05 0 2.05.35 2.6.95l1.48-2.88m-1.48 2.88v3.24l-.9 1.05v2.05m-2.12-2.97-.35 2.97m-5.28-3.7-.35 3.7m-2.25-4.4.25 4.4M2.15 5.5l-1.25.95.35 1.35h1.98L3 9.97l1.72 1.15c2.2.6 4.25.52 6.58.28l2.1.92" fill="none" stroke="#111" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m4.15 4.65.3 2.25 1.2-.75-.6-1.65Z" fill="#111"/>
+</svg>

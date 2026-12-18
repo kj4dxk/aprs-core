@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate ` (0x60)</title>
+  <path d="M2 2l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 2l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 2l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 6l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 6l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 6l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2 10l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 10l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M12 10l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M4 14l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M9 14l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M14 14l.6 1.2" fill="none" stroke="#009cf0" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

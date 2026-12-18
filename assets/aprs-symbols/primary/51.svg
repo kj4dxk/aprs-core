@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary Q (0x51)</title>
+  <circle cx="8.5" cy="8.5" r="7.4" fill="#111"/>
+  <circle cx="8.5" cy="8.5" r="6.65" fill="#fff"/>
+  <circle cx="8.5" cy="8.5" r="4.65" fill="#111"/>
+  <circle cx="8.5" cy="8.5" r="4" fill="#fff"/>
+  <circle cx="8.5" cy="8.5" r="1" fill="#111"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary K (0x4B)</title>
+  <path fill="#111" d="M.8 8.2 8.5 1.2l7.7 7h-1.85v7.9H2.65V8.2Z"/>
+  <path fill="#e00000" d="M.8 8.2 8.5 1.2l7.7 7h-1.85v7.9H2.65V8.2Z"/>
+  <rect x="6.6" y="9.3" width="3.8" height="5.8" rx="0.25" fill="#4a2420"/>
+  <circle cx="8.5" cy="4.6" r="1" fill="#ffeb00"/>
+</svg>

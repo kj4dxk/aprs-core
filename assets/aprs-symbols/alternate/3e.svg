@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate &gt; (0x3E)</title>
+  <rect x="3.4" y="4.2" width="1.7" height="3.25" rx="0.5" fill="#111"/>
+  <rect x="11.9" y="4.2" width="1.7" height="3.25" rx="0.5" fill="#111"/>
+  <rect x="3.4" y="10" width="1.7" height="3.25" rx="0.5" fill="#111"/>
+  <rect x="11.9" y="10" width="1.7" height="3.25" rx="0.5" fill="#111"/>
+  <rect x="4.55" y="1.25" width="7.9" height="14.5" rx="2.6" fill="#e00000"/>
+  <path fill="#8c1518" d="M5.35 5.5q3.15-1.8 6.3 0l-.65 1.55H6Zm.65 5.35h5l.65 1.15q-3.15 1.45-6.3 0Z"/>
+</svg>

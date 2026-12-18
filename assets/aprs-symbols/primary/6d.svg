@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary m (0x6D)</title>
+  <g transform="translate(1.951 1.5) scale(1.18)">
+  <path d="M0 5V0l1.5 2.7L3 0v5" fill="none" stroke="#370ca5" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(6.73 1.5) scale(1.18)">
+  <path d="M0 0h3M1.5 0v5M0 5h3" fill="none" stroke="#370ca5" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(11.509 1.5) scale(1.18)">
+  <path d="M3 .7Q2-.5 1 .2-.2.7 0 3t3 1.3" fill="none" stroke="#370ca5" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(5.95 6.05) scale(.3)">
+  <path fill="#e00000" d="M6.9.8h3.2v6.1h6.1v3.2h-6.1v6.1H6.9v-6.1H.8V6.9h6.1Z"/>
+  </g>
+  <g transform="translate(7 11.25) scale(1)">
+  <path d="M3 0H0v5h3M0 2.5h2.4" fill="none" stroke="#370ca5" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary L (0x4C)</title>
+  <rect x="2.45" y="1.4" width="13.1" height="13.3" rx="1" fill="#111"/>
+  <rect x="1.4" y="2.5" width="12.9" height="13.2" rx="0.9" fill="#b96930"/>
+  <rect x="2.5" y="3.55" width="10.7" height="10.9" rx="1.1" fill="#111"/>
+  <rect x="3.35" y="4.4" width="9" height="9.2" rx="1" fill="#b6bdb7"/>
+  <rect x="4.2" y="5.2" width="7.3" height="7.6" rx="0.8" fill="#00b500"/>
+  <g transform="translate(4.99475 6.975) scale(0.81)">
+  <path d="M1.5 0C-.6 0-.6 5 1.5 5S3.6 0 1.5 0Z" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(8.27525 6.975) scale(0.81)">
+  <path d="M0 5V0l3 5V0" fill="none" stroke="#111" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

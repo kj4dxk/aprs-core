@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS primary w (0x77)</title>
+  <rect x="0.8" y="0.8" width="15.4" height="15.4" rx="1" fill="#370ca5"/>
+  <g transform="translate(2.136 5.63333) scale(1.14667)">
+  <path d="M0 0v5M3 0v5M0 2.5h3" fill="none" stroke="#fff" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(6.78 5.63333) scale(1.14667)">
+  <path d="M0 .85a1.55 1.55 0 0 1 3 .45C3 2.5.1 3.3 0 5h3" fill="none" stroke="#fff" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(11.424 5.63333) scale(1.14667)">
+  <path d="M1.5 0C-.6 0-.6 5 1.5 5S3.6 0 1.5 0Z" fill="none" stroke="#fff" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

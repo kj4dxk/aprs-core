@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17">
+  <title>APRS alternate 9 (0x39)</title>
+  <path fill="#0000ce" d="M2.4 2.4h7.35v12.8H2.4Zm8.15 3.4h1.8l1.7 2.45v5.15q0 1.45-1.45 1.45t-1.45-1.45v-2.7h-.6Z"/>
+  <rect x="3.5" y="3.5" width="5.1" height="2.7" rx="0.28" fill="#fff"/>
+  <path d="M1.6 15.2h9" fill="none" stroke="#0000ce" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
