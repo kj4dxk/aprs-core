@@ -30,3 +30,15 @@ The manifest and core tests detect missing, stale or changed derivatives. Update
 and test each application's core pin together so fixes cannot silently diverge.
 
 See `assets/aprs-symbols/README.md` and the repository licenses for provenance.
+
+## Other shared data
+
+The assets root also owns tocalls.json (the device-identification catalog,
+maintained by Hessu OH7LZB and the APRS identifier contributors;
+https://github.com/hessu/aprs-deviceid) and aprs_servers.json (first-run
+server presets with source URLs and snapshot date embedded in the file).
+Windows and Linux load these through the core runtime JAR at their existing
+resource paths. They are bundled defaults; this move does not change saved
+server presets or override a user-selected external device catalog. Mobile
+applications retain their existing server setup behavior. App icons and logos
+are application branding and remain in their host repositories.
