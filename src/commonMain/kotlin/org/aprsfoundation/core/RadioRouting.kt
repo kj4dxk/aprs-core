@@ -24,7 +24,7 @@ class RadioRouter(private val ownCall: String, private val rules: RadioRules) {
             RadioPacket.parse(packet.payload.drop(1))?.takeIf {onInternet(it)}?.let {internet[packet.source]=now;internet[it.source]=now}
             trim(internet);return
         }
-        if(onInternet(packet)) return
+        if(!AprsSpatial.heardOnRadio(packet)) return
         val key=port to packet.source;val old=heard[key]
         // Retain a recent direct hearing when a duplicate arrives through distant digipeaters.
         if(old==null || now-old.at>=rules.heardSeconds*1000L || packet.usedHops<=rules.maximumHops)

@@ -96,6 +96,9 @@ object AprsSpatial {
         if(q>=0 && q+1<packet.path.size) result.add(packet.path[q+1].trimEnd('*'))
         return result
     }
-    fun directlyHeard(packet:RadioPacket)=packet.usedHops==0 && !packet.payload.startsWith('}') &&
+    /** Only for a frame received on a radio input. IS paths and third-party
+     * payloads cannot establish local reachability for the decoded station. */
+    fun heardOnRadio(packet:RadioPacket)=!packet.payload.startsWith('}') &&
         packet.path.none {it.startsWith("q") || it.trimEnd('*') in listOf("TCPIP","TCPXX")}
+    fun directlyHeard(packet:RadioPacket)=packet.usedHops==0 && heardOnRadio(packet)
 }
