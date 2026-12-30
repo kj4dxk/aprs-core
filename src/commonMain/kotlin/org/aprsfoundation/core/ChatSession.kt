@@ -10,6 +10,8 @@ interface AprsMessageTransport {
     fun canSend(): Boolean
     suspend fun sendMessage(account: String, recipient: String, text: String, id: String)
     suspend fun acknowledge(account: String, recipient: String, id: String)
+    suspend fun acknowledgeReceived(account:String,message:AprsMessage) =
+        acknowledge(account,message.sender,requireNotNull(message.acknowledgementId ?: message.id))
     suspend fun sendPending(account:String,message:PendingChat) = sendMessage(account,message.peer,message.body,message.wireId)
 }
 
@@ -44,7 +46,7 @@ class ChatSession(
                 try {
                     repository.receive(account, message)
                     if (message.id != null && client.canSend())
-                        client.acknowledge(account, message.sender, message.acknowledgementId ?: message.id)
+                        client.acknowledgeReceived(account,message)
                 } catch (cancelled: CancellationException) { throw cancelled }
                 catch (_: Exception) { error("Unable to save or acknowledge an incoming message") }
             }

@@ -4,7 +4,7 @@ package org.aprsfoundation.core
 data class AprsMessage(val sender: String, val recipient: String, val text: String,
                        val id: String? = null, val acknowledgement: String? = null,
                        val rejected: Boolean = false, val replyAck: String? = null,
-                       val acknowledgementId: String? = id)
+                       val acknowledgementId: String? = id, val replyPort:String? = null)
 
 object AprsMessages {
     // APRSIS32 uses UTF-8 for Greek message bodies. Protocol identifiers remain ASCII.
